@@ -1,0 +1,136 @@
+{
+  "checkedAt": "2026-12-01T09:55:16.638Z",
+  "fixtures": [
+    {
+      "matchup": 1,
+      "home": 95.32,
+      "away": 134.64,
+      "winner": 12,
+      "correct": true,
+      "words": 230
+    },
+    {
+      "matchup": 2,
+      "home": 141.22,
+      "away": 109.72,
+      "winner": 1,
+      "correct": true,
+      "words": 241
+    },
+    {
+      "matchup": 3,
+      "home": 123.34,
+      "away": 183.04,
+      "winner": 10,
+      "correct": false,
+      "words": 247
+    },
+    {
+      "matchup": 4,
+      "home": 141.42,
+      "away": 126.3,
+      "winner": 3,
+      "correct": true,
+      "words": 247
+    },
+    {
+      "matchup": 5,
+      "home": 139.9,
+      "away": 110.74,
+      "winner": 8,
+      "correct": true,
+      "words": 246
+    },
+    {
+      "matchup": 6,
+      "home": 62.62,
+      "away": 126.9,
+      "winner": 5,
+      "correct": true,
+      "words": 243
+    }
+  ],
+  "previewPreserved": true,
+  "comparison": "Week 12",
+  "rankings": [
+    10,
+    5,
+    3,
+    1,
+    6,
+    9,
+    8,
+    12,
+    7,
+    2,
+    4,
+    11
+  ],
+  "recentAverages": [
+    {
+      "rosterId": 1,
+      "average": 126.13
+    },
+    {
+      "rosterId": 2,
+      "average": 96.55
+    },
+    {
+      "rosterId": 3,
+      "average": 131.47
+    },
+    {
+      "rosterId": 4,
+      "average": 103.37
+    },
+    {
+      "rosterId": 5,
+      "average": 138.94
+    },
+    {
+      "rosterId": 6,
+      "average": 123.03
+    },
+    {
+      "rosterId": 7,
+      "average": 112.69
+    },
+    {
+      "rosterId": 8,
+      "average": 121.59
+    },
+    {
+      "rosterId": 9,
+      "average": 128.55
+    },
+    {
+      "rosterId": 10,
+      "average": 159.58
+    },
+    {
+      "rosterId": 11,
+      "average": 85.89
+    },
+    {
+      "rosterId": 12,
+      "average": 127.69
+    }
+  ],
+  "homepage": {
+    "rankingWeek": 13,
+    "reviewWeek": 12,
+    "reviews": 6,
+    "talkingPoints": 3
+  },
+  "forecast": {
+    "refreshed": false,
+    "reason": "Missing roster projection: Antonio Williams, Week 13; previous snapshot cannot bank a newly selected starter",
+    "lastPublished": "2026-11-24T11:14:03.342Z"
+  },
+  "settlement": {
+    "status": "final",
+    "settledAt": "2026-12-01T09:52:44.565Z",
+    "authorization": "Commissioner requested both reviews and picks settlement now on 1 December 2026; normal 11am schedule unchanged.",
+    "leaderboardRowsVerified": 12
+  }
+}

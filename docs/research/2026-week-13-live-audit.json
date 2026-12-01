@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-01T09:53:42.192Z",
+  "currentWeek": 13,
+  "currentBallotReady": true,
+  "lockAt": "2026-12-06T18:00:00+00:00",
+  "finalized": true,
+  "reviews": 6,
+  "homeRankingWeek": 13,
+  "homeReviewWeek": 12,
+  "homeTalkingPoints": 3,
+  "matchups": [
+    {
+      "matchup": 1,
+      "home": 95.32,
+      "away": 134.64,
+      "review": "Murphy remembers how to win. Dave remembers how to score 95."
+    },
+    {
+      "matchup": 2,
+      "home": 141.22,
+      "away": 109.72,
+      "review": "Burns takes sixth. Joe’s fourth-place booking needs a deposit."
+    },
+    {
+      "matchup": 3,
+      "home": 123.34,
+      "away": 183.04,
+      "review": "Shane sends Alan the bill for changing our mind."
+    },
+    {
+      "matchup": 4,
+      "home": 141.42,
+      "away": 126.3,
+      "review": "Keenan survives 71.70 from Tommy’s backs. Shark Boy sinks anyway."
+    },
+    {
+      "matchup": 5,
+      "home": 139.9,
+      "away": 110.74,
+      "review": "Hugo beats Jack and hands Tommy the guitar case."
+    },
+    {
+      "matchup": 6,
+      "home": 62.62,
+      "away": 126.9,
+      "review": "Karl wins by 64.28. The schedule complaint takes a week off."
+    }
+  ]
+}
