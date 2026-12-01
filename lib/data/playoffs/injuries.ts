@@ -2,15 +2,36 @@ import type { ReturnWindow } from '@/lib/playoffs/types';
 // Add a window only when dated reporting supports both bounds. An empty list
 // deliberately leaves undated Out/IR absences excluded rather than guessing.
 export const returnWindows: ReturnWindow[] = [];
-export const injurySources = [
+// Dated absences can explain a missing projection before Sleeper's status catches
+// up. These exclusions expire and stop applying as soon as a projection returns.
+export const unprojectedAbsences = [
   {
-    name: 'Brandon Aiyuk',
-    checkedAt: '2026-11-20',
-    weeks: '11–14',
-    note: 'Reinstated with a roster exemption, but no verified playing return; Sleeper DNR status is excluded.',
+    playerId: '13301',
+    name: 'Antonio Williams',
+    season: 2026,
+    firstWeek: 13,
+    lastWeek: 14,
+    checkedAt: '2026-12-01',
+    weeks: '13–14',
+    note: 'Meniscus surgery with no confirmed return date. Excluded while unprojected; an earlier return could improve Burns’ chances.',
     source:
-      'https://amp.nfl.com/news/nfl-reinstates-receiver-brandon-aiyuk-to-49ers-after-he-left-team-last-year',
+      'https://www.commanders.com/news/final-thoughts-updates-at-the-wr-position',
   },
+  {
+    playerId: '6803',
+    name: 'Brandon Aiyuk',
+    season: 2026,
+    firstWeek: 13,
+    lastWeek: 14,
+    checkedAt: '2026-12-01',
+    weeks: '13–14',
+    note: 'On Washington’s practice squad with no fixed playing timetable. Excluded while unprojected; elevation could improve Karl’s chances.',
+    source:
+      'https://www.commanders.com/news/final-thoughts-updates-at-the-wr-position',
+  },
+];
+export const injurySources = [
+  ...unprojectedAbsences,
   {
     name: 'Puka Nacua',
     checkedAt: '2026-11-20',
@@ -21,11 +42,11 @@ export const injurySources = [
   },
   {
     name: 'Josh Jacobs',
-    checkedAt: '2026-11-20',
-    weeks: '11–14',
-    note: 'Finger surgery; no bounded return date. Excluded while listed Out/IR.',
+    checkedAt: '2026-12-01',
+    weeks: '13–14',
+    note: 'A Week 13 return depends on practice after finger surgery. No confirmed return window; excluded while listed Out/IR.',
     source:
-      'https://www.packers.com/news/packers-rb-josh-jacobs-to-miss-time-due-to-surgery-on-broken-finger-nov-9-2026',
+      'https://fantasy-www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30',
   },
   {
     name: 'Jalen Hurts',

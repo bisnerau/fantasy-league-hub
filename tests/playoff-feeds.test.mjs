@@ -142,3 +142,154 @@ void test('public forecast reads cannot publish and retain valid snapshot when N
     globalThis.fetch = original;
   }
 });
+
+// A complete twelve-team feed isolates documented missing projections from
+// ordinary source failures. All twelve completed games were ties at zero.
+async function withProjectionFeed(options, run) {
+  const { buildInput } = await import('../lib/playoffs/feeds.ts');
+  const season = options.season ?? 2026;
+  const ids = [
+    '13301',
+    '6803',
+    ...Array.from({ length: 10 }, (_, i) => `wr${i}`),
+  ];
+  const rows = ids.map((id, i) => ({
+    roster_id: i + 1,
+    matchup_id: Math.floor(i / 2) + 1,
+    points: 0,
+    starters: [id],
+    players_points: { [id]: 0 },
+  }));
+  const priorFetch = globalThis.fetch;
+  globalThis.fetch = async (url) => {
+    const path = url instanceof Request ? url.url : url.toString();
+    if (path.endsWith('/players/nfl'))
+      return Response.json(
+        Object.fromEntries(
+          ids.map((id) => [
+            id,
+            {
+              full_name:
+                id === '13301'
+                  ? 'Antonio Williams'
+                  : id === '6803'
+                    ? 'Brandon Aiyuk'
+                    : id,
+              position: 'WR',
+              team: 'WAS',
+              status: 'Active',
+              injury_status: id === '13301' ? 'Questionable' : null,
+            },
+          ]),
+        ),
+      );
+    if (path.endsWith('/rosters'))
+      return Response.json(
+        ids.map((id, i) => ({
+          roster_id: i + 1,
+          players: [id],
+          reserve: [],
+          settings: { wins: 0, losses: 0, ties: 12, fpts: 0, fpts_against: 0 },
+        })),
+      );
+    if (path.endsWith('/users')) return Response.json([]);
+    if (path.includes('/matchups/')) return Response.json(rows);
+    if (path.includes('/projections/')) {
+      const week = Number(path.match(/\/projections\/nfl\/\d+\/(\d+)/)[1]);
+      const date = `${season}-12-${week === 13 ? '06' : '13'}`;
+      return Response.json(
+        Array.from({ length: 200 }, (_, i) => {
+          const id = ids[i] ?? `filler${i}`;
+          const missing =
+            (i < 2 && !options.restored) || id === options.missing;
+          return {
+            player_id: id,
+            team: 'WAS',
+            opponent: 'TEN',
+            date: missing ? null : date,
+            stats: missing ? { adp_dd_ppr: 1000 } : { rec: 5 },
+          };
+        }),
+      );
+    }
+    if (path.includes('espn.com')) {
+      const date = path.match(/dates=(\d{4})(\d{2})(\d{2})/);
+      return Response.json({
+        events: [
+          {
+            id: date[0],
+            date: `${date[1]}-${date[2]}-${date[3]}T18:00Z`,
+            status: { type: { state: 'pre', completed: false } },
+            competitions: [
+              {
+                competitors: [
+                  { team: { abbreviation: 'WAS' } },
+                  { team: { abbreviation: 'TEN' } },
+                ],
+              },
+            ],
+          },
+        ],
+      });
+    }
+    return Response.json({
+      league_id: 'fixture-league',
+      season: String(season),
+      total_rosters: 12,
+      settings: {
+        playoff_week_start: 15,
+        playoff_teams: 6,
+        last_scored_leg: 12,
+      },
+      roster_positions: ['WR', 'BN'],
+      scoring_settings: { rec: 1 },
+    });
+  };
+  try {
+    await run(() => buildInput('fixture-league'));
+  } finally {
+    globalThis.fetch = priorFetch;
+  }
+}
+
+void test('documented unprojected absences permit a current forecast and disclose the exclusions', async () => {
+  await withProjectionFeed({}, async (build) => {
+    const input = await build();
+    assert.equal(input.completedThrough, 12);
+    assert.equal(input.fixtures.length, 12);
+    for (const id of ['13301', '6803']) {
+      const affected = input.lineups.filter((l) =>
+        l.players.some((p) => p.id === id),
+      );
+      assert.equal(affected.length, 2);
+      for (const lineup of affected) {
+        assert.equal(lineup.players[0].available, false);
+        assert.match(lineup.notes.join(' '), /Excluded while unprojected/);
+        assert.match(lineup.notes.join(' '), /commanders.com/);
+      }
+    }
+  });
+});
+
+void test('restored projections re-enable eligible players without retaining an exclusion note', async () => {
+  await withProjectionFeed({ restored: true }, async (build) => {
+    const input = await build();
+    for (const lineup of input.lineups) {
+      assert.equal(lineup.players[0].available, true);
+      assert.equal(lineup.players[0].mean, 5);
+      assert.doesNotMatch(lineup.notes.join(' '), /Excluded while unprojected/);
+    }
+  });
+});
+
+void test('unexplained missing projections still block publication and dated exceptions expire', async () => {
+  await withProjectionFeed({ missing: 'wr0' }, async (build) => {
+    await assert.rejects(build(), /Missing roster projection: wr0, Week 13/);
+  });
+  await withProjectionFeed({ season: 2027 }, async (build) => {
+    await assert.rejects(
+      build(),
+      /Missing roster projection: Antonio Williams, Week 13/,
+    );
+  });
+});

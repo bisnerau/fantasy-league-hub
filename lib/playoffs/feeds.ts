@@ -8,7 +8,11 @@ import type {
 import { matchupScore } from '@/lib/sleeper/scores';
 import calibration from '../data/playoffs/calibration.json' with { type: 'json' };
 import names from '../data/experiments/odds-week-eleven.json' with { type: 'json' };
-import { returnWindows, injurySources } from '@/lib/data/playoffs/injuries';
+import {
+  returnWindows,
+  injurySources,
+  unprojectedAbsences,
+} from '@/lib/data/playoffs/injuries';
 import { MODEL_VERSION } from './types';
 import type { ForecastInput, ForecastLineup, ForecastPlayer } from './types';
 import { projectionPoints } from './scoring';
@@ -226,10 +230,24 @@ export async function buildInput(
         const name = p.full_name ?? `${p.first_name} ${p.last_name}`,
           status = p.injury_status ?? p.status;
         let projection = projected.get(id);
+        const absence = !projection?.date
+          ? unprojectedAbsences.find(
+              (a) =>
+                a.playerId === id &&
+                a.season === Number(league.season) &&
+                week >= a.firstWeek &&
+                week <= a.lastWeek,
+            )
+          : undefined;
         const excluded =
+          Boolean(absence) ||
           ['Out', 'IR', 'PUP', 'Sus', 'DNR', 'NA'].includes(status ?? '') ||
           (roster.reserve ?? []).includes(id);
-        if (excluded)
+        if (absence)
+          lineup.notes.push(
+            `${name}: ${absence.note} Checked ${absence.checkedAt}. ${absence.source}`,
+          );
+        else if (excluded)
           lineup.notes.push(
             `${name}: ${status ?? 'reserve'}; excluded through Week 14 without a documented return window (Sleeper, checked ${new Date().toISOString().slice(0, 10)}).`,
           );
