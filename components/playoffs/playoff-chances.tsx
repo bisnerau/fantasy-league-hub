@@ -296,22 +296,22 @@ export function PlayoffChances({
       )}
       <figure className="pc-playoff-picture">
         <a
-          href="/playoffs/2026-week-11-playoff-picture.png"
+          href="/playoffs/2026-week-13-playoff-picture.png"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Open the Week 11 playoff picture full size in a new tab"
+          aria-label="Open the Week 13 playoff picture full size in a new tab"
         >
           <Image
-            src="/playoffs/2026-week-11-playoff-picture.png"
-            width={1671}
+            src="/playoffs/2026-week-13-playoff-picture.png"
+            width={1670}
             height={941}
             unoptimized
-            alt="MAC 12 Week 11 playoff standings with team logos: Tampa B’AH, Whos Throwing Diggs, The Finest Wagyu and Pronouns Who Dey leading the way; Cooper Kupp Mah Balls and D’onta FourMore! looking over their shoulder; Mahomes-lander n The Boys and Burns XI sniffing around."
+            alt="MAC 12 Week 13 playoff standings with team logos: Whos Throwing Diggs, Pronouns Who Dey, Tampa B’AH and Cooper Kupp Mah Balls leading the way; The Finest Wagyu and Burns XI looking over their shoulder; D’onta FourMore! and Mahomes-lander n The Boys sniffing around."
           />
           <span>Tap to view full size ↗</span>
         </a>
         <figcaption>
-          Week 11 snapshot · 20 Nov 2026, 10:26 Irish time. The graphic stays
+          Week 13 snapshot · 1 Dec 2026, 10:14 Irish time. The graphic stays
           fixed; the odds below update with the forecast and your scenario
           picks.
         </figcaption>
