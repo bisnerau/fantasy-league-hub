@@ -156,6 +156,20 @@ export const macEpisodes: readonly MacEpisode[] = [
     durationSeconds: 150,
     portrait: '/images/return-of-the-mac/mackorcle-senior-v9.webp',
   },
+  {
+    slug: '2026-week-13-race-for-disgrace',
+    title: 'The Race for Disgrace.',
+    publishedAt: '2026-12-04T16:14:16Z',
+    recordedOn: '2026-12-04',
+    season: '2026',
+    week: 13,
+    manager: 'Tommy O’Brien, Hugo Walsh and Aidan Murphy',
+    team: 'The race to avoid last',
+    context: 'Week 13 punishment race special · Two weeks left',
+    audio: '/audio/return-of-the-mac/2026-week-13-race-for-disgrace.mp3',
+    durationSeconds: 171,
+    portrait: '/images/return-of-the-mac/mackorcle-senior-v9.webp',
+  },
 ];
 
 export function getMacEpisodes(
