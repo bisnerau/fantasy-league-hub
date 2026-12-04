@@ -8,6 +8,7 @@ import { weekNinePublishedAt } from './newsletters/2026-week-9';
 import { weekTenPublishedAt } from './newsletters/2026-week-10';
 import { weekElevenPublishedAt } from './newsletters/2026-week-11';
 import { weekTwelvePublishedAt } from './newsletters/2026-week-12';
+import { weekThirteenPublishedAt } from './newsletters/2026-week-13';
 
 export type MatchOfTheWeek = NewsletterKey & {
   selectedAt: string;
@@ -161,6 +162,19 @@ export const matchOfTheWeekSelections: readonly MatchOfTheWeek[] = [
       'Friday Thanksgiving update: Burns and Joe began 5–6, separated by 21.14 season points around the last playoff place. Burns now leads 67.80–40.90, with three regular-season games left to protect six years of perfect playoff attendance.',
     buildUp:
       'One seat left at the table and two managers who think they booked it. Swift’s 29.20 has improved Burns’ position, but Joe has six starters left to the commissioner’s five. Purdy’s ankle still needs attention. We retain the Burns call with Thursday’s scoring known; the published 10/11 and 11/10 prices remain frozen. Neither can clinch here, but the loser will have considerably less appetite for the league table.',
+  },
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 13,
+    sleeperMatchupId: 4,
+    homeRosterId: 6,
+    awayRosterId: 8,
+    selectedAt: weekThirteenPublishedAt,
+    reason:
+      'Friday selection after Kansas City–Los Angeles: the household derby returns with Alan chasing a bye at 8–4 and Hugo only 26.06 season points above Tommy at 3–9. Neither has starter points banked. One house gets both ends of the league table this weekend.',
+    buildUp:
+      'Alan needs to recover from Shane’s 183.04; Hugo has just beaten Jack and passed the guitar case to Tommy. Taylor’s bye makes Walsh’s task harder, while Burrow’s full Thursday practice helps the champion. Higgins is back to limited work, with his final status pending. Our Friday call is Alan. Hugo has already made one former champion miserable this fortnight; the current one is conveniently close by.',
   },
 ];
 

@@ -8,9 +8,33 @@ import { weekNinePublishedAt } from './newsletters/2026-week-9';
 import { weekTenPublishedAt } from './newsletters/2026-week-10';
 import { weekElevenPublishedAt } from './newsletters/2026-week-11';
 import { weekTwelvePublishedAt } from './newsletters/2026-week-12';
+import { weekThirteenPublishedAt } from './newsletters/2026-week-13';
 
 // Preview-day homepage copy is separate from the frozen Tuesday ranking archive.
 const editions = [
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 13,
+    publishedAt: weekThirteenPublishedAt,
+    points: [
+      {
+        title: 'Dave has spent $53 to make Burns nervous.',
+        text: 'Sharpe bought Buffalo’s defence and Pitts, then took a 15.50–8.90 Thursday lead. A win draws him level with Burns at 6–7. The commissioner is still our narrow Friday call, with seven starters each left to play.',
+        href: '/matchups?week=13#matchup-1',
+      },
+      {
+        title: 'The household derby has a guitar in the hallway.',
+        text: 'Alan chases a bye at 8–4; Hugo is only 26.06 season points above Tommy at 3–9. Taylor’s bye hurts Walsh, while Burrow practised fully Thursday. Our Friday Match of the Week call is Alan, with the opening NFL game already complete.',
+        href: '/matchups?week=13#matchup-4',
+      },
+      {
+        title: 'Check the Friday reports. Bank picks by Sunday at six.',
+        text: 'Joe’s Purdy, Nabers and Skattebo remain availability checks; Keenan’s Jacobs and Watson were limited Thursday. Final designations are pending. Picks and Bankers lock at 18:00 Irish time on Sunday 6 December. Two regular-season fixtures remain.',
+        href: '/matchups?week=13#matchup-3',
+      },
+    ],
+  },
   {
     leagueId: '1389706813993160704',
     season: '2026',
