@@ -2,6 +2,23 @@ import type { MatchupNewsletter } from '../matchup-newsletters';
 
 export const weekThirteenPublishedAt = '2026-12-04T09:15:24Z';
 
+export const weekThirteenReviewPublishedAt = '2026-12-08T09:01:46Z';
+
+const reviewSources = [
+  {
+    label: 'Sleeper · completed Week 13 scores and recorded starter points',
+    url: 'https://api.sleeper.app/v1/league/1389706813993160704/matchups/13',
+  },
+  {
+    label: 'Sleeper · Tuesday records and current rosters',
+    url: 'https://api.sleeper.app/v1/league/1389706813993160704/rosters',
+  },
+  {
+    label: 'Sleeper · final regular-season fixtures, Week 14',
+    url: 'https://api.sleeper.app/v1/league/1389706813993160704/matchups/14',
+  },
+];
+
 const sleeperSources = [
   {
     label: 'Sleeper · Friday Week 13 scores and selected lineups',
@@ -31,6 +48,30 @@ export const weekThirteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 1,
     homeRosterId: 1,
     awayRosterId: 11,
+    review: {
+      version: 1,
+      editorial: true,
+      publishBeforeSettlement: true,
+      publishedAt: weekThirteenReviewPublishedAt,
+      headline: 'Dave beats the commissioner without breaking a hundred.',
+      summary:
+        'Sharpe wins 99.46–90.08 and joins Burns at 6–7. The commissioner still holds sixth on points, but the final playoff place now comes with a direct challenger and one game left.',
+      sections: [
+        {
+          title: 'The receivers did their part',
+          text: 'Tate scored 30.70 and Chase added 29.20. The other seven Burns starters combined for 30.18. Swift and Kyren managed six between them, Collins returned 4.50 and Darnold’s Monday 6.28 finished the chase. Two excellent receiver scores should have bought more than this. Burns has somehow submitted both the case for his playoff place and the case against it on the same team sheet.',
+        },
+        {
+          title: 'Dave gets value from the familiar faces',
+          text: 'Love’s 23.76 and McMillan’s 22.40 supplied nearly half Sharpe’s total. His new Pitts–Buffalo combination returned 13.40, useful rather than spectacular after the $53 waiver spend. The 9.38 margin also survives the obvious Burns bench appeal: putting Wilson’s 11.20 in for Kyren’s 2.50 adds 8.70 and still leaves the commissioner 0.68 short. That is hindsight, not proof the change was obvious before kickoff.',
+        },
+        {
+          title: 'The Friday call: Emmet Burns — wrong',
+          text: 'We trusted Burns’ remaining receivers to erase Dave’s Thursday advantage. They delivered; the rest of the lineup did not. Burns leads Dave by 258.10 season points, so equal records currently favour him. Week 14 sends Keenan to Burns and Shane to Dave. Joe, Murphy and Niall are still one win back. Sixth place has become a crowded conversation in which nobody is particularly entitled to sound confident.',
+        },
+      ],
+      sources: reviewSources,
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -71,6 +112,36 @@ export const weekThirteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 2,
     homeRosterId: 10,
     awayRosterId: 12,
+    review: {
+      version: 1,
+      editorial: true,
+      publishBeforeSettlement: true,
+      publishedAt: weekThirteenReviewPublishedAt,
+      headline: 'Murphy brings Shane back down from 183.',
+      summary:
+        'Aidan wins 112.82–92.62 for his second straight victory. Shane drops to 9–4 and loses the league lead to Karl; Murphy reaches 5–8 and keeps a narrow route to sixth alive.',
+      sections: [
+        {
+          title: 'A different Monday experience',
+          text: 'Last week Hubbard and Coker supplied 72.20 for Shane. This time they combined for 15.20, while Smith-Njigba returned 5.20 and Stroud 11.82. Lamb’s Monday 20.90 was welcome but could not repair the rest. The total fell by 90.42 in a week. Shane still leads the league in season scoring; Murphy has simply demonstrated that previous points are not transferable.',
+        },
+        {
+          title: 'Enough help to survive Dak',
+          text: 'Prescott scored 7.82, but London’s 22.80 and Meyers’ 17.30 had already given Murphy a platform. Cook, Etienne, Judkins and Hockenson all reached double figures, with Reichard adding twelve. Aidan won without needing one enormous individual return. His receivers have also become more important: Monday’s Rams update says Adams will not have his practice window opened this week.',
+        },
+        {
+          title: 'The Friday call: Shane Marmion — wrong',
+          text: 'We backed the leader and Murphy beat him by 20.20. Aidan cannot catch the top five, but sixth remains reachable if he beats Hugo, both Burns and Dave lose, and the points tiebreak falls his way against the other contenders. He starts only 2.08 season points behind Burns. Shane gets Dave with a first-round bye still to secure. Murphy’s playoff attendance speech has acquired a small, inconvenient amount of supporting evidence.',
+        },
+      ],
+      sources: [
+        ...reviewSources,
+        {
+          label: 'NFL, 7 December · Adams practice window remains closed',
+          url: 'https://fantasy-www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-7',
+        },
+      ],
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -115,6 +186,36 @@ export const weekThirteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 3,
     homeRosterId: 3,
     awayRosterId: 7,
+    review: {
+      version: 1,
+      editorial: true,
+      publishBeforeSettlement: true,
+      publishedAt: weekThirteenReviewPublishedAt,
+      headline: 'Four straight for Keenan. Joe runs out of Monday.',
+      summary:
+        'Andrew wins 130.22–118.12 and reaches 9–4. Charbonnet’s Monday haul makes the finish respectable for Joe, but a third consecutive defeat leaves Ennis needing help in the final round.',
+      sections: [
+        {
+          title: 'The returning players make themselves useful',
+          text: 'Watson supplied 20.30 and Jacobs 10.70 after last week’s availability concerns. Odunze led with 29.90, Barkley added 23.80 and Smith contributed sixteen. Keenan has scored at least 130 in each of the last three weeks, averaging 136.60. The 2021 champion is making a much more current argument than the usual request to respect the framed certificate.',
+        },
+        {
+          title: 'Joe’s rally comes with a bench complaint',
+          text: 'Purdy’s 29.32, Golden’s 25.60 and Charbonnet’s 26.50 accounted for 81.42 of Joe’s points. The other six starters managed 36.70. Seattle’s twelve and Freiermuth’s 12.80 sat behind Cincinnati’s four and LaPorta’s 5.30. Those two position-compatible hindsight swaps add 15.50, enough to reverse the 12.10 defeat; neither one alone does it. The bench had an answer, although that does not make the pregame choices automatic.',
+        },
+        {
+          title: 'The Friday call: Andrew Keenan — correct',
+          text: 'Andrew’s depth justified the call and takes him into Week 14 against Burns with a bye still possible. Joe faces leader Karl at 5–8. He needs a win, defeats for Burns and Dave, and the scoring tiebreak to cooperate. Monday’s news gives him something to monitor: Gordon is day to day and Skattebo could return. Neither is a confirmed Week 14 clearance. Joe’s fourth-place reputation now sounds positively aspirational.',
+        },
+      ],
+      sources: [
+        ...reviewSources,
+        {
+          label: 'NFL, 7 December · Gordon and Skattebo updates',
+          url: 'https://fantasy-www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-7',
+        },
+      ],
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -163,6 +264,40 @@ export const weekThirteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 4,
     homeRosterId: 6,
     awayRosterId: 8,
+    review: {
+      version: 1,
+      editorial: true,
+      publishBeforeSettlement: true,
+      publishedAt: weekThirteenReviewPublishedAt,
+      headline: 'Alan keeps the house. Hugo keeps the guitar in sight.',
+      summary:
+        'The household Match of the Week goes to Alan, 105.24–77.16. Horgan reaches 9–4 and stays in the bye race; Hugo remains 3–10, just 25.92 season points above Tommy with one round left.',
+      sections: [
+        {
+          title: 'A derby won without much shouting',
+          text: 'Gibbs’ 23.50 led Alan, with Waller adding 12.10 and both Philadelphia and Sunday pickup Myers returning twelve. Burrow’s 10.24 was modest, but the champion did not need a spectacular quarterback performance. He recovered from the Shane defeat by 28.08. The household bragging rights are clear enough, even if neither resident will be framing this particular scoreboard.',
+        },
+        {
+          title: 'Taylor’s bye leaves a hole',
+          text: 'Caleb supplied 21.16 and McConkey 17.20 for Hugo. Montgomery and Javonte combined for 15.50, while Cameron, Lemon and Kraft managed 12.30 between them. Concepcion’s 17.40 on the bench makes a fair hindsight talking point: replacing Cameron adds 13.90, still only half the losing margin. Hugo recorded the weekly low. Tommy scored just 0.14 more, trimming the last-place points gap without either side winning.',
+        },
+        {
+          title: 'The Friday call: Alan Horgan — correct',
+          text: 'Taylor’s absence and Alan’s stronger available lineup made the call work. The next worry is Gibbs: Detroit said Monday his ankle had soreness and swelling, with his status to be decided later in the week. Alan faces Niall; Hugo gets Murphy as Taylor comes off his bye. The punishment follows regular-season last place. A Hugo win with a Tommy defeat ends the argument; matching results leave the points totals to decide whose Christmas becomes musical.',
+        },
+      ],
+      sources: [
+        ...reviewSources,
+        {
+          label: 'Sleeper · Myers and Nix acquired by Alan on Sunday',
+          url: 'https://api.sleeper.app/v1/league/1389706813993160704/transactions/13',
+        },
+        {
+          label: 'Lions, 7 December · Gibbs ankle update from Dan Campbell',
+          url: 'https://www.detroitlions.com/news/key-questions-what-are-the-injury-updates-coming-out-of-sunday-s-win-over-falcons-sewell-gibbs-wagner',
+        },
+      ],
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -207,6 +342,36 @@ export const weekThirteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 5,
     homeRosterId: 4,
     awayRosterId: 5,
+    review: {
+      version: 1,
+      editorial: true,
+      publishBeforeSettlement: true,
+      publishedAt: weekThirteenReviewPublishedAt,
+      headline: 'Karl goes top with 82. Tommy would like a recount.',
+      summary:
+        'Moroney wins the week’s closest game, 82.00–77.30, and takes sole possession of first at 10–3. Tommy remains last at 3–10 after another opportunity slips through his fingers.',
+      sections: [
+        {
+          title: 'First place, fourth-lowest score',
+          text: 'Daniels left Washington’s game with an ankle injury and returned 0.40. Coleman’s 16.30, Bijan’s 15.20, McBride’s 13.40 and Corum’s thirteen gave Karl just enough elsewhere. His 82 would have lost to eight of the other eleven teams. Instead, it becomes a fifth straight win and the league lead after Shane’s defeat. Moroney is entitled to enjoy it. Nobody else is obliged to admire the presentation.',
+        },
+        {
+          title: 'Seven points on the wrong defence',
+          text: 'Irving and Stevenson supplied 36.40, but Milton returned 9.80 and Roush zero. Chicago scored thirteen on Tommy’s bench while Houston scored six in his lineup. That seven-point hindsight swap turns a 4.70 loss into a 2.30 win. It is not proof Chicago was the obvious choice before kickoff; it is proof that Shark Boy has another deeply unpleasant result to inspect after it.',
+        },
+        {
+          title: 'The Friday call: Karl Moroney — correct, barely',
+          text: 'Karl survived the quarterback injury and gets Joe next. Monday’s update says Daniels’ MRI was clean, with practice planned and an expectation of playing, subject to setbacks. That is better news than Tuesday’s still-Out Sleeper tag, but not a final designation. Tommy gets Jack, whose 159.58 led the week, and trails Hugo by 25.92 season points. The last-place escape route exists. It has not been made especially welcoming.',
+        },
+      ],
+      sources: [
+        ...reviewSources,
+        {
+          label: 'NFL, 7 December · Daniels MRI and planned return to practice',
+          url: 'https://amp.nfl.com/news/commanders-qb-jayden-daniels-gets-good-news-on-mri-will-practice-this-week',
+        },
+      ],
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -241,6 +406,30 @@ export const weekThirteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 6,
     homeRosterId: 2,
     awayRosterId: 9,
+    review: {
+      version: 1,
+      editorial: true,
+      publishBeforeSettlement: true,
+      publishedAt: weekThirteenReviewPublishedAt,
+      headline: 'Jack scores 159. Niall makes it look even bigger.',
+      summary:
+        'Ringrose wins 159.58–79.86, the week’s highest score and biggest margin. Jack ends a two-game slide and secures a playoff place at 8–5; Niall falls to 5–8 with one game left.',
+      sections: [
+        {
+          title: 'Jefferson takes charge',
+          text: 'Jefferson’s 40.90 set the pace, with McCaffrey adding 24.80, Allen 21.68 and Shakir twenty. Even the $5 kicker purchase joined in: Smack supplied seventeen. Jack did not require Henry during Baltimore’s bye to produce the weekly high. After two totals below 111, this was a properly substantial reply. Ringrose has remembered that a playoff campaign is easier when the team scores some points.',
+        },
+        {
+          title: 'Nineteen points were not much of a head start',
+          text: 'Walker’s Thursday nineteen had given Niall something encouraging to discuss. Dowdle and Olave then combined for 2.20, Lawrence returned 10.56 and Jacksonville one. The total stopped at 79.86, a third straight week below a hundred. Downs’ 16.60 on the bench would improve matters but comes nowhere near explaining a 79.72-point defeat. This one cannot be solved by finding a single unused substitute.',
+        },
+        {
+          title: 'The Friday call: Jack Ringrose — correct',
+          text: 'Jack’s remaining firepower erased the early deficit and leaves him beyond the reach of the sixth-place contenders. He faces Tommy in the final round. Niall gets Alan and needs a win plus defeats for both Burns and Dave, followed by a favourable scoring tiebreak. He starts 90.94 season points behind Burns, with Joe and Murphy also chasing. Hall’s return from the Jets’ bye helps; the arithmetic remains distinctly less friendly.',
+        },
+      ],
+      sources: reviewSources,
+    },
     preview: {
       version: 1,
       editorial: true,

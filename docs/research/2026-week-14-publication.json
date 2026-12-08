@@ -1,0 +1,314 @@
+{
+  "checkedAt": "2026-12-08T09:07:48.250Z",
+  "forecast": {
+    "id": "e187fe77-3c41-496a-9463-6a998abb7566",
+    "createdAt": "2026-12-08T09:05:48.483292+00:00",
+    "asOf": "2026-12-08T09:05:48.026Z",
+    "completedThrough": 13,
+    "fixtures": 6,
+    "iterations": 100000,
+    "verifiedExactReadback": true,
+    "teams": [
+      {
+        "bye": 0.68192,
+        "last": 0,
+        "playoff": 1,
+        "finishes": [
+          0.29946,
+          0.38246,
+          0.31708,
+          0.001,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rosterId": 5
+      },
+      {
+        "bye": 0.81252,
+        "last": 0,
+        "playoff": 1,
+        "finishes": [
+          0.59354,
+          0.21898,
+          0.1252,
+          0.06228,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rosterId": 10
+      },
+      {
+        "bye": 0.45159,
+        "last": 0,
+        "playoff": 1,
+        "finishes": [
+          0.10674,
+          0.34485,
+          0.32587,
+          0.21594,
+          0.0066,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rosterId": 6
+      },
+      {
+        "bye": 0.05397,
+        "last": 0,
+        "playoff": 1,
+        "finishes": [
+          0.00026,
+          0.05371,
+          0.22376,
+          0.31584,
+          0.40643,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rosterId": 3
+      },
+      {
+        "bye": 0,
+        "last": 0,
+        "playoff": 1,
+        "finishes": [
+          0,
+          0,
+          0.00809,
+          0.40494,
+          0.58697,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rosterId": 9
+      },
+      {
+        "bye": 0,
+        "last": 0,
+        "playoff": 0.59542,
+        "finishes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.59542,
+          0.2083,
+          0.16199,
+          0.03406,
+          0.00023,
+          0,
+          0
+        ],
+        "rosterId": 1
+      },
+      {
+        "bye": 0,
+        "last": 0,
+        "playoff": 0.11509,
+        "finishes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.11509,
+          0.17284,
+          0.22964,
+          0.33592,
+          0.14651,
+          0,
+          0
+        ],
+        "rosterId": 11
+      },
+      {
+        "bye": 0,
+        "last": 0,
+        "playoff": 0.2463,
+        "finishes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.2463,
+          0.40651,
+          0.17542,
+          0.1136,
+          0.05817,
+          0,
+          0
+        ],
+        "rosterId": 7
+      },
+      {
+        "bye": 0,
+        "last": 0,
+        "playoff": 0.04297,
+        "finishes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.04297,
+          0.17612,
+          0.25231,
+          0.31635,
+          0.21225,
+          0,
+          0
+        ],
+        "rosterId": 12
+      },
+      {
+        "bye": 0,
+        "last": 0,
+        "playoff": 0.00022,
+        "finishes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.00022,
+          0.03623,
+          0.18064,
+          0.20007,
+          0.58284,
+          0,
+          0
+        ],
+        "rosterId": 2
+      },
+      {
+        "bye": 0,
+        "last": 0.25981,
+        "playoff": 0,
+        "finishes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.74019,
+          0.25981
+        ],
+        "rosterId": 8
+      },
+      {
+        "bye": 0,
+        "last": 0.74019,
+        "playoff": 0,
+        "finishes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.25981,
+          0.74019
+        ],
+        "rosterId": 4
+      }
+    ]
+  },
+  "ballot": {
+    "week": 14,
+    "lockAt": "2026-12-13T18:00:00+00:00",
+    "ready": true,
+    "fixtures": [
+      {
+        "matchupId": 1,
+        "home": 10,
+        "away": 11
+      },
+      {
+        "matchupId": 2,
+        "home": 1,
+        "away": 3
+      },
+      {
+        "matchupId": 3,
+        "home": 8,
+        "away": 12
+      },
+      {
+        "matchupId": 4,
+        "home": 5,
+        "away": 7
+      },
+      {
+        "matchupId": 5,
+        "home": 2,
+        "away": 6
+      },
+      {
+        "matchupId": 6,
+        "home": 4,
+        "away": 9
+      }
+    ]
+  },
+  "reports": {
+    "week": 13,
+    "published": 6,
+    "finalized": false
+  },
+  "homepage": {
+    "rankingWeek": 14,
+    "talkingPoints": 3,
+    "leadWeek": 13
+  },
+  "predictionTables": {
+    "prediction_weekly_leaderboard": {
+      "rows": 12,
+      "valid": true,
+      "completedPicks": 0
+    },
+    "prediction_season_leaderboard": {
+      "rows": 12,
+      "valid": true,
+      "completedPicks": 864
+    },
+    "pricesUnchanged": true
+  }
+}

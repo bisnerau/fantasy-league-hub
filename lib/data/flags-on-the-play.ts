@@ -5,6 +5,7 @@ import { weekSixReviewPublishedAt } from './newsletters/2026-week-6';
 import { weekSevenReviewPublishedAt } from './newsletters/2026-week-7';
 
 import { weekEightReviewPublishedAt } from './newsletters/2026-week-8';
+import { weekThirteenReviewPublishedAt } from './newsletters/2026-week-13';
 
 export type FlagOnThePlay = {
   leagueId: string;
@@ -24,6 +25,17 @@ export type FlagOnThePlay = {
 // Authored with Tuesday's reviews from verified Sleeper stats; never generated.
 // One flag per league/week at most, shown only once that week has settled.
 export const flagsOnThePlay: readonly FlagOnThePlay[] = [
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 13,
+    rosterId: 4,
+    manager: 'Tommy O’Brien',
+    call: 'Illegal use of the bench, repeat offence',
+    text: 'Chicago scored 13 on Tommy’s bench while starting Houston returned 6. That seven-point hindsight swap turns his 4.70-point loss to Karl into a 2.30-point win. The referee cannot prove it was obvious before kickoff; he can confirm that this is becoming a theme.',
+    penalty: '4.70 yards and a defensive coordinator vacancy',
+    publishedAt: weekThirteenReviewPublishedAt,
+  },
   {
     leagueId: '1389706813993160704',
     season: '2026',

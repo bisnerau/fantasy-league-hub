@@ -11,6 +11,7 @@ import { weekTenPowerRankings } from './power-rankings/2026-week-10';
 import { weekElevenPowerRankings } from './power-rankings/2026-week-11';
 import { weekTwelvePowerRankings } from './power-rankings/2026-week-12';
 import { weekThirteenPowerRankings } from './power-rankings/2026-week-13';
+import { weekFourteenPowerRankings } from './power-rankings/2026-week-14';
 
 export type PowerRankingEntry = {
   rosterId: number;
@@ -48,6 +49,7 @@ export const powerRankingEditions: readonly PowerRankingEdition[] = [
   weekElevenPowerRankings,
   weekTwelvePowerRankings,
   weekThirteenPowerRankings,
+  weekFourteenPowerRankings,
 ];
 
 export function getPowerRankingEditions(

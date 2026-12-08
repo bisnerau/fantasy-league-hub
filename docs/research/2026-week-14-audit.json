@@ -1,0 +1,285 @@
+{
+  "checkedAt": "2026-12-08T09:05:47.706Z",
+  "publishedAt": "2026-12-08T09:01:46Z",
+  "previewPreserved": true,
+  "nflGamesFinal": 14,
+  "grading": "Normal Tuesday 11:00 Europe/Dublin; completed-game reports published before picks settlement",
+  "fixtures": [
+    {
+      "matchupId": 1,
+      "home": 1,
+      "away": 11,
+      "scores": [
+        90.08,
+        99.46
+      ],
+      "winner": 11,
+      "originalPick": 1,
+      "correct": false,
+      "words": 222
+    },
+    {
+      "matchupId": 2,
+      "home": 10,
+      "away": 12,
+      "scores": [
+        92.62,
+        112.82
+      ],
+      "winner": 12,
+      "originalPick": 10,
+      "correct": false,
+      "words": 217
+    },
+    {
+      "matchupId": 3,
+      "home": 3,
+      "away": 7,
+      "scores": [
+        130.22,
+        118.12
+      ],
+      "winner": 3,
+      "originalPick": 3,
+      "correct": true,
+      "words": 216
+    },
+    {
+      "matchupId": 4,
+      "home": 6,
+      "away": 8,
+      "scores": [
+        105.24,
+        77.16
+      ],
+      "winner": 6,
+      "originalPick": 6,
+      "correct": true,
+      "words": 226
+    },
+    {
+      "matchupId": 5,
+      "home": 4,
+      "away": 5,
+      "scores": [
+        77.3,
+        82
+      ],
+      "winner": 5,
+      "originalPick": 5,
+      "correct": true,
+      "words": 223
+    },
+    {
+      "matchupId": 6,
+      "home": 2,
+      "away": 9,
+      "scores": [
+        79.86,
+        159.58
+      ],
+      "winner": 9,
+      "originalPick": 9,
+      "correct": true,
+      "words": 225
+    }
+  ],
+  "rankings": [
+    {
+      "id": 3,
+      "rank": 1,
+      "record": "9–4",
+      "points": 130.22,
+      "average": 136.6
+    },
+    {
+      "id": 10,
+      "rank": 2,
+      "record": "9–4",
+      "points": 92.62,
+      "average": 140.54
+    },
+    {
+      "id": 9,
+      "rank": 3,
+      "record": "8–5",
+      "points": 159.58,
+      "average": 124.39
+    },
+    {
+      "id": 5,
+      "rank": 4,
+      "record": "10–3",
+      "points": 82,
+      "average": 114.15
+    },
+    {
+      "id": 6,
+      "rank": 5,
+      "record": "9–4",
+      "points": 105.24,
+      "average": 108.99
+    },
+    {
+      "id": 1,
+      "rank": 6,
+      "record": "6–7",
+      "points": 90.08,
+      "average": 122.13
+    },
+    {
+      "id": 12,
+      "rank": 7,
+      "record": "5–8",
+      "points": 112.82,
+      "average": 114.32
+    },
+    {
+      "id": 7,
+      "rank": 8,
+      "record": "5–8",
+      "points": 118.12,
+      "average": 109.35
+    },
+    {
+      "id": 8,
+      "rank": 9,
+      "record": "3–10",
+      "points": 77.16,
+      "average": 112.97
+    },
+    {
+      "id": 11,
+      "rank": 10,
+      "record": "6–7",
+      "points": 99.46,
+      "average": 98.53
+    },
+    {
+      "id": 4,
+      "rank": 11,
+      "record": "3–10",
+      "points": 77.3,
+      "average": 101.56
+    },
+    {
+      "id": 2,
+      "rank": 12,
+      "record": "5–8",
+      "points": 79.86,
+      "average": 79.84
+    }
+  ],
+  "nextLock": "2026-12-13T18:00:00.000Z",
+  "standings": {
+    "week": 14,
+    "mode": "live",
+    "weeklyHistoryAvailable": true,
+    "scheduleMatrixAvailable": true,
+    "teams": [
+      {
+        "rosterId": 5,
+        "wins": 10,
+        "losses": 3,
+        "pointsFor": 1587.04,
+        "streak": "W5"
+      },
+      {
+        "rosterId": 10,
+        "wins": 9,
+        "losses": 4,
+        "pointsFor": 1802.6,
+        "streak": "L1"
+      },
+      {
+        "rosterId": 6,
+        "wins": 9,
+        "losses": 4,
+        "pointsFor": 1708.64,
+        "streak": "W1"
+      },
+      {
+        "rosterId": 3,
+        "wins": 9,
+        "losses": 4,
+        "pointsFor": 1484.5,
+        "streak": "W4"
+      },
+      {
+        "rosterId": 9,
+        "wins": 8,
+        "losses": 5,
+        "pointsFor": 1634.6,
+        "streak": "W1"
+      },
+      {
+        "rosterId": 1,
+        "wins": 6,
+        "losses": 7,
+        "pointsFor": 1496.8,
+        "streak": "L1"
+      },
+      {
+        "rosterId": 11,
+        "wins": 6,
+        "losses": 7,
+        "pointsFor": 1238.7,
+        "streak": "W1"
+      },
+      {
+        "rosterId": 7,
+        "wins": 5,
+        "losses": 8,
+        "pointsFor": 1514.48,
+        "streak": "L3"
+      },
+      {
+        "rosterId": 12,
+        "wins": 5,
+        "losses": 8,
+        "pointsFor": 1494.72,
+        "streak": "W2"
+      },
+      {
+        "rosterId": 2,
+        "wins": 5,
+        "losses": 8,
+        "pointsFor": 1405.86,
+        "streak": "L3"
+      },
+      {
+        "rosterId": 8,
+        "wins": 3,
+        "losses": 10,
+        "pointsFor": 1435.04,
+        "streak": "L1"
+      },
+      {
+        "rosterId": 4,
+        "wins": 3,
+        "losses": 10,
+        "pointsFor": 1409.12,
+        "streak": "L4"
+      }
+    ]
+  },
+  "seasonHub": {
+    "completedWeeks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "awardsThrough": 12,
+    "transactionReady": true,
+    "note": "Awards and My Season results respect Tuesday 11:00 grading boundary; live standings already include Week 13."
+  }
+}
