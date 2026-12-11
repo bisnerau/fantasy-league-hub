@@ -170,6 +170,20 @@ export const macEpisodes: readonly MacEpisode[] = [
     durationSeconds: 171,
     portrait: '/images/return-of-the-mac/mackorcle-senior-v9.webp',
   },
+  {
+    slug: '2026-week-14-away-day',
+    title: 'The Away Day.',
+    publishedAt: '2026-12-11T12:21:55Z',
+    recordedOn: '2026-12-11',
+    season: '2026',
+    week: 14,
+    manager: 'Tommy O’Brien and Hugo Walsh',
+    team: 'The Away Day battle and the playoff race',
+    context: 'Week 14 Friday preview · After Thursday’s game',
+    audio: '/audio/return-of-the-mac/2026-week-14-away-day.mp3',
+    durationSeconds: 181,
+    portrait: '/images/return-of-the-mac/mackorcle-senior-v9.webp',
+  },
 ];
 
 export function getMacEpisodes(
