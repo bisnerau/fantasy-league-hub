@@ -9,6 +9,7 @@ import { weekTenPublishedAt } from './newsletters/2026-week-10';
 import { weekElevenPublishedAt } from './newsletters/2026-week-11';
 import { weekTwelvePublishedAt } from './newsletters/2026-week-12';
 import { weekThirteenPublishedAt } from './newsletters/2026-week-13';
+import { weekFourteenPublishedAt } from './newsletters/2026-week-14';
 
 export type MatchOfTheWeek = NewsletterKey & {
   selectedAt: string;
@@ -175,6 +176,19 @@ export const matchOfTheWeekSelections: readonly MatchOfTheWeek[] = [
       'Friday selection after Kansas City–Los Angeles: the household derby returns with Alan chasing a bye at 8–4 and Hugo only 26.06 season points above Tommy at 3–9. Neither has starter points banked. One house gets both ends of the league table this weekend.',
     buildUp:
       'Alan needs to recover from Shane’s 183.04; Hugo has just beaten Jack and passed the guitar case to Tommy. Taylor’s bye makes Walsh’s task harder, while Burrow’s full Thursday practice helps the champion. Higgins is back to limited work, with his final status pending. Our Friday call is Alan. Hugo has already made one former champion miserable this fortnight; the current one is conveniently close by.',
+  },
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 14,
+    sleeperMatchupId: 2,
+    homeRosterId: 1,
+    awayRosterId: 3,
+    selectedAt: weekFourteenPublishedAt,
+    reason:
+      'Friday selection after Minnesota–New England: Burns is sixth at 6–7 with one fixture left to protect his perfect playoff attendance. Keenan is 9–4, has won four straight and still has a bye to chase. Neither has starter points banked.',
+    buildUp:
+      'Burns has recruited Richardson and Harvey and filled his defence slot with Tampa Bay at the final morning check. Keenan has covered Aubrey’s bye with Sanders; Watson and Smith remain injury checks. Our Friday call is Keenan at 8/11, with Burns 11/8. Dave is level with the commissioner on wins and three more managers wait one win behind. Burns would prefer the league’s final playoff place to require less collective supervision.',
   },
 ];
 

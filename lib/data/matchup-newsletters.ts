@@ -12,6 +12,7 @@ import { weekTenReports } from './newsletters/2026-week-10';
 import { weekElevenReports } from './newsletters/2026-week-11';
 import { weekTwelveReports } from './newsletters/2026-week-12';
 import { weekThirteenReports } from './newsletters/2026-week-13';
+import { weekFourteenReports } from './newsletters/2026-week-14';
 
 export type NewsletterKey = {
   leagueId: string;
@@ -44,6 +45,7 @@ export const matchupNewsletters: readonly MatchupNewsletter[] = [
   ...weekElevenReports,
   ...weekTwelveReports,
   ...weekThirteenReports,
+  ...weekFourteenReports,
 ];
 
 // A candidate only: callers still load the week and require settled results

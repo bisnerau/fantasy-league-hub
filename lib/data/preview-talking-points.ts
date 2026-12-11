@@ -9,9 +9,34 @@ import { weekTenPublishedAt } from './newsletters/2026-week-10';
 import { weekElevenPublishedAt } from './newsletters/2026-week-11';
 import { weekTwelvePublishedAt } from './newsletters/2026-week-12';
 import { weekThirteenPublishedAt } from './newsletters/2026-week-13';
+import { weekFourteenPublishedAt } from './newsletters/2026-week-14';
 
 // Preview-day homepage copy is separate from the frozen Tuesday ranking archive.
 const editions = [
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 14,
+    publishedAt: weekFourteenPublishedAt,
+    points: [
+      {
+        title:
+          'The commissioner’s attendance record gets its final inspection.',
+        text: 'Burns–Keenan is Match of the Week. Sixth-place Burns is level with Dave on wins; Joe, Murphy and Niall wait one win behind. We take Keenan at 8/11. Burns has now filled his defence slot with new arrival Tampa Bay.',
+        href: '/matchups?week=14#matchup-2',
+      },
+      {
+        title: 'Gibbs misses practice. Niall has eight spaces to fill.',
+        text: 'Gibbs missed Wednesday and Thursday; Bowers was limited. Alan has Addison’s ten banked, but his 10/11 price against Niall is narrow. Murray’s 09:21 estimate of 22.93 counts only selected starter Walker; the prices include eligible bench cover.',
+        href: '/matchups?week=14#matchup-5',
+      },
+      {
+        title: 'One regular-season Sunday left. Picks close at six.',
+        text: 'All six Friday previews and prices include Thursday’s Minnesota–New England game. Final injury designations are pending. Picks and Bankers lock at 18:00 Irish time on Sunday 13 December. Hugo starts 25.92 season points above Tommy in the last-place race.',
+        href: '/matchups?week=14',
+      },
+    ],
+  },
   {
     leagueId: '1389706813993160704',
     season: '2026',

@@ -1,0 +1,115 @@
+{
+  "checkedAt": "2026-12-11T09:22:17.358Z",
+  "matchupsUnchanged": true,
+  "weeksUnchanged": true,
+  "prediction_votes": {
+    "unchanged": true,
+    "count": 54,
+    "sha256": "3bedbf1fd11855a64c0acbd6a2634d808296c7f4a9c9542b8e451dc50a345a9a"
+  },
+  "prediction_bankers": {
+    "unchanged": true,
+    "count": 8,
+    "sha256": "7e2001f3182ddaa48e7f89109667cb08e31f15680d30e0d0a14f576e3d183bbc"
+  },
+  "priorPricesUnchanged": true,
+  "pricesMatchReceipt": true,
+  "prices": [
+    {
+      "matchup_id": 1171,
+      "roster_id": 10,
+      "numerator": 2,
+      "denominator": 5,
+      "payout": 1.4,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1171,
+      "roster_id": 11,
+      "numerator": 5,
+      "denominator": 2,
+      "payout": 3.5,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1172,
+      "roster_id": 1,
+      "numerator": 11,
+      "denominator": 8,
+      "payout": 2.38,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1172,
+      "roster_id": 3,
+      "numerator": 8,
+      "denominator": 11,
+      "payout": 1.73,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1173,
+      "roster_id": 8,
+      "numerator": 4,
+      "denominator": 7,
+      "payout": 1.57,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1173,
+      "roster_id": 12,
+      "numerator": 7,
+      "denominator": 4,
+      "payout": 2.75,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1174,
+      "roster_id": 5,
+      "numerator": 15,
+      "denominator": 8,
+      "payout": 2.88,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1174,
+      "roster_id": 7,
+      "numerator": 8,
+      "denominator": 15,
+      "payout": 1.53,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1175,
+      "roster_id": 2,
+      "numerator": 11,
+      "denominator": 10,
+      "payout": 2.1,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1175,
+      "roster_id": 6,
+      "numerator": 10,
+      "denominator": 11,
+      "payout": 1.91,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1176,
+      "roster_id": 4,
+      "numerator": 5,
+      "denominator": 2,
+      "payout": 3.5,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    },
+    {
+      "matchup_id": 1176,
+      "roster_id": 9,
+      "numerator": 2,
+      "denominator": 5,
+      "payout": 1.4,
+      "published_at": "2026-12-11T09:22:10.931995+00:00"
+    }
+  ]
+}
