@@ -1,0 +1,338 @@
+{
+  "checkedAt": "2026-12-11T10:42:32.864Z",
+  "assumption": {
+    "playerId": "5022",
+    "name": "Dallas Goedert",
+    "season": 2026,
+    "firstWeek": 14,
+    "lastWeek": 14,
+    "checkedAt": "2026-12-11",
+    "weeks": "14",
+    "note": "Week 14 modelling assumption: unavailable while unprojected after missing Wednesday and Thursday with a shoulder injury. Not officially ruled out. Shane has Kittle as cover; a Goedert return could improve his options.",
+    "source": "https://www.philadelphiaeagles.com/news/colts-vs-eagles-injury-report-2026-nfl-week-14-jeremiah-trotter-jr-riq-woolen-dallas-goedert"
+  },
+  "kittleMean": 13.55,
+  "base": [
+    {
+      "rosterId": 5,
+      "manager": "Karl Moroney",
+      "playoff": 1,
+      "bye": 0.76423,
+      "last": 0
+    },
+    {
+      "rosterId": 10,
+      "manager": "Shane Marmion",
+      "playoff": 1,
+      "bye": 0.77609,
+      "last": 0
+    },
+    {
+      "rosterId": 6,
+      "manager": "Alan Horgan",
+      "playoff": 1,
+      "bye": 0.37951,
+      "last": 0
+    },
+    {
+      "rosterId": 3,
+      "manager": "Andrew Keenan",
+      "playoff": 1,
+      "bye": 0.08017,
+      "last": 0
+    },
+    {
+      "rosterId": 9,
+      "manager": "Jack Ringrose",
+      "playoff": 1,
+      "bye": 0,
+      "last": 0
+    },
+    {
+      "rosterId": 1,
+      "manager": "Emmet Burns",
+      "playoff": 0.56235,
+      "bye": 0,
+      "last": 0
+    },
+    {
+      "rosterId": 11,
+      "manager": "David Sharpe",
+      "playoff": 0.16076,
+      "bye": 0,
+      "last": 0
+    },
+    {
+      "rosterId": 7,
+      "manager": "Joe Ennis",
+      "playoff": 0.24968,
+      "bye": 0,
+      "last": 0
+    },
+    {
+      "rosterId": 12,
+      "manager": "Aidan Murphy",
+      "playoff": 0.02626,
+      "bye": 0,
+      "last": 0
+    },
+    {
+      "rosterId": 2,
+      "manager": "Niall Murray",
+      "playoff": 0.00095,
+      "bye": 0,
+      "last": 0
+    },
+    {
+      "rosterId": 8,
+      "manager": "Hugo Walsh",
+      "playoff": 0,
+      "bye": 0,
+      "last": 0.15126
+    },
+    {
+      "rosterId": 4,
+      "manager": "Tommy O’Brien",
+      "playoff": 0,
+      "bye": 0,
+      "last": 0.84874
+    }
+  ],
+  "sensitivity": [
+    {
+      "hypotheticalGoedertMean": 10,
+      "selected": false,
+      "teams": [
+        {
+          "rosterId": 5,
+          "playoff": 1,
+          "bye": 0.76423,
+          "last": 0
+        },
+        {
+          "rosterId": 10,
+          "playoff": 1,
+          "bye": 0.77609,
+          "last": 0
+        },
+        {
+          "rosterId": 6,
+          "playoff": 1,
+          "bye": 0.37951,
+          "last": 0
+        },
+        {
+          "rosterId": 3,
+          "playoff": 1,
+          "bye": 0.08017,
+          "last": 0
+        },
+        {
+          "rosterId": 9,
+          "playoff": 1,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 1,
+          "playoff": 0.56235,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 11,
+          "playoff": 0.16076,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 7,
+          "playoff": 0.24968,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 12,
+          "playoff": 0.02626,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 2,
+          "playoff": 0.00095,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 8,
+          "playoff": 0,
+          "bye": 0,
+          "last": 0.15126
+        },
+        {
+          "rosterId": 4,
+          "playoff": 0,
+          "bye": 0,
+          "last": 0.84874
+        }
+      ]
+    },
+    {
+      "hypotheticalGoedertMean": 15,
+      "selected": true,
+      "teams": [
+        {
+          "rosterId": 5,
+          "playoff": 1,
+          "bye": 0.75881,
+          "last": 0
+        },
+        {
+          "rosterId": 10,
+          "playoff": 1,
+          "bye": 0.78834,
+          "last": 0
+        },
+        {
+          "rosterId": 6,
+          "playoff": 1,
+          "bye": 0.37687,
+          "last": 0
+        },
+        {
+          "rosterId": 3,
+          "playoff": 1,
+          "bye": 0.07598,
+          "last": 0
+        },
+        {
+          "rosterId": 9,
+          "playoff": 1,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 1,
+          "playoff": 0.56504,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 11,
+          "playoff": 0.15198,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 7,
+          "playoff": 0.25513,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 12,
+          "playoff": 0.02685,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 2,
+          "playoff": 0.001,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 8,
+          "playoff": 0,
+          "bye": 0,
+          "last": 0.15126
+        },
+        {
+          "rosterId": 4,
+          "playoff": 0,
+          "bye": 0,
+          "last": 0.84874
+        }
+      ]
+    },
+    {
+      "hypotheticalGoedertMean": 20,
+      "selected": true,
+      "teams": [
+        {
+          "rosterId": 5,
+          "playoff": 1,
+          "bye": 0.74217,
+          "last": 0
+        },
+        {
+          "rosterId": 10,
+          "playoff": 1,
+          "bye": 0.82655,
+          "last": 0
+        },
+        {
+          "rosterId": 6,
+          "playoff": 1,
+          "bye": 0.36848,
+          "last": 0
+        },
+        {
+          "rosterId": 3,
+          "playoff": 1,
+          "bye": 0.0628,
+          "last": 0
+        },
+        {
+          "rosterId": 9,
+          "playoff": 1,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 1,
+          "playoff": 0.57299,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 11,
+          "playoff": 0.12475,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 7,
+          "playoff": 0.2726,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 12,
+          "playoff": 0.02862,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 2,
+          "playoff": 0.00104,
+          "bye": 0,
+          "last": 0
+        },
+        {
+          "rosterId": 8,
+          "playoff": 0,
+          "bye": 0,
+          "last": 0.15126
+        },
+        {
+          "rosterId": 4,
+          "playoff": 0,
+          "bye": 0,
+          "last": 0.84874
+        }
+      ]
+    }
+  ],
+  "hypotheticalMeansAreNotPlayerProjections": true
+}

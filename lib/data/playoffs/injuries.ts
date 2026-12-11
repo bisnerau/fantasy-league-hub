@@ -2,9 +2,21 @@ import type { ReturnWindow } from '@/lib/playoffs/types';
 // Add a window only when dated reporting supports both bounds. An empty list
 // deliberately leaves undated Out/IR absences excluded rather than guessing.
 export const returnWindows: ReturnWindow[] = [];
-// Dated absences can explain a missing projection before Sleeper's status catches
-// up. These exclusions expire and stop applying as soon as a projection returns.
+// Dated absences or explicit availability assumptions can explain a missing
+// projection. Exclusions expire and stop applying once a projection returns.
 export const unprojectedAbsences = [
+  {
+    playerId: '5022',
+    name: 'Dallas Goedert',
+    season: 2026,
+    firstWeek: 14,
+    lastWeek: 14,
+    checkedAt: '2026-12-11',
+    weeks: '14',
+    note: 'Week 14 modelling assumption: unavailable while unprojected after missing Wednesday and Thursday with a shoulder injury. Not officially ruled out. Shane has Kittle as cover; a Goedert return could improve his options.',
+    source:
+      'https://www.philadelphiaeagles.com/news/colts-vs-eagles-injury-report-2026-nfl-week-14-jeremiah-trotter-jr-riq-woolen-dallas-goedert',
+  },
   {
     playerId: '13301',
     name: 'Antonio Williams',
