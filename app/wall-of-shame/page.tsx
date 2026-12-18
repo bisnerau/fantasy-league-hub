@@ -194,7 +194,7 @@ export default async function WallOfShamePage() {
                   {activeForfeit.loser}
                 </p>
                 <p className="mt-1 text-[11px] text-muted-foreground">
-                  The standings will decide their fate.
+                  Prime Time · 12th · 1,505.66 regular-season points
                 </p>
               </div>
             </aside>

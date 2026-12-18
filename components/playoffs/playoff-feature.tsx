@@ -4,24 +4,24 @@ export function PlayoffFeature() {
     <a
       href="/playoff-chances"
       className="halftime-feature"
-      aria-label="Explore Playoff Chances"
+      aria-label="View the playoff draw"
     >
       <div>
-        <p>MAC 12 · THE RUN-IN</p>
+        <p>MAC 12 · WEEK 15</p>
         <h2>
-          Playoff Chances<span>.</span>
+          The playoff draw<span>.</span>
         </h2>
         <p className="halftime-feature-copy">
-          Who’s sniffing around? Who’s looking over their shoulder? The odds,
-          the bubble and the games that matter.
+          Alan faces Keenan for a shot at Shane. Jack and Burns play for a place
+          against Karl.
         </p>
         <span className="halftime-feature-link">
-          Explore the race <ArrowUpRight size={18} />
+          See both brackets <ArrowUpRight size={18} />
         </span>
       </div>
       <div className="halftime-feature-clock" aria-hidden="true">
         06<span>/12</span>
-        <small>SPOTS TO FILL</small>
+        <small>QUALIFIED</small>
       </div>
     </a>
   );

@@ -31,7 +31,9 @@ export default async function StandingsPage() {
           {played ? `After Week ${played}` : `Week ${data.week}`}
         </p>
         <h1 className="mt-2 font-heading text-4xl font-black leading-none tracking-[-0.05em] sm:text-5xl">
-          The playoff race.
+          {played === 14
+            ? 'Final regular-season standings.'
+            : 'The playoff race.'}
         </h1>
       </header>
 

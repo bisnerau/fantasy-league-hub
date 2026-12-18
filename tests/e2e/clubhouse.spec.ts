@@ -534,9 +534,12 @@ test('the Wall of Shame sticker peels by tap and by keyboard', async ({
   await sticker.focus();
   await page.keyboard.press('Enter');
   await expect(sticker).toHaveAttribute('aria-expanded', 'true');
-  await expect(
-    page.getByRole('link', { name: 'See the evidence' }),
-  ).toBeFocused();
+  const reveal = page.getByRole('region', { name: /2026 wooden spoon/ });
+  await expect(reveal).toContainText('Tommy O’Brien');
+  await expect(reveal).toContainText('The Away Day');
+  const link = reveal.getByRole('link', { name: 'See the forfeit' });
+  await expect(link).toBeFocused();
+  await expect(link).toHaveAttribute('href', '/wall-of-shame');
 });
 
 test('reduced motion keeps the homepage still', async ({ page, request }) => {

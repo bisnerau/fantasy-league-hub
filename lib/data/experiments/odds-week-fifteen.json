@@ -1,0 +1,1205 @@
+{
+  "snapshot": "2026-12-18T14:47:27.368Z",
+  "season": 2026,
+  "week": 15,
+  "lineupBasis": "best",
+  "method": "MAC 12 scoring on Sleeper weekly projections; best legal lineup including bench; opponent adjustment from points allowed by position this season, halved and capped at ±12%.",
+  "matchups": [
+    {
+      "id": 1,
+      "teams": [
+        {
+          "id": 3,
+          "name": "Andrew Keenan",
+          "color": "#7656c8",
+          "baseTotal": 119.3,
+          "adjustedTotal": 118.24,
+          "banked": 0,
+          "missing": [],
+          "matchupNotes": [
+            "Jared Goff vs MIN: difficult QB matchup (1/32; 32 is easiest)."
+          ],
+          "teamName": "Cooper Kupp Mah Balls",
+          "avatar": "82aec8e811b839b8ec25d7b458afd57b",
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "lineup": [
+            {
+              "name": "Jared Goff",
+              "position": "QB",
+              "points": 14.07,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Josh Jacobs",
+              "position": "RB",
+              "points": 16.52,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Ashton Jeanty",
+              "position": "RB",
+              "points": 13.16,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Christian Watson",
+              "position": "WR",
+              "points": 17.26,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Zay Flowers",
+              "position": "WR",
+              "points": 16.56,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Tommy Tremble",
+              "position": "TE",
+              "points": 10.5,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "Brandon Aubrey",
+              "position": "K",
+              "points": 7.96,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Kansas City Chiefs",
+              "position": "DEF",
+              "points": 9.34,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Rome Odunze",
+              "position": "WR",
+              "points": 13.93,
+              "locked": false,
+              "fromBench": false
+            }
+          ],
+          "adjustedLineup": [
+            {
+              "name": "Jared Goff",
+              "position": "QB",
+              "points": 12.38,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Josh Jacobs",
+              "position": "RB",
+              "points": 17.57,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Ashton Jeanty",
+              "position": "RB",
+              "points": 13.05,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Christian Watson",
+              "position": "WR",
+              "points": 16.65,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Zay Flowers",
+              "position": "WR",
+              "points": 16.19,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Tommy Tremble",
+              "position": "TE",
+              "points": 11.15,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "Brandon Aubrey",
+              "position": "K",
+              "points": 7.96,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Kansas City Chiefs",
+              "position": "DEF",
+              "points": 9.34,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Rome Odunze",
+              "position": "WR",
+              "points": 13.95,
+              "locked": false,
+              "fromBench": false
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Alan Horgan",
+          "color": "#d74c9b",
+          "baseTotal": 128.62,
+          "adjustedTotal": 131.25,
+          "banked": 0,
+          "missing": [],
+          "matchupNotes": [
+            "Jahmyr Gibbs vs MIN: difficult RB matchup (2/32; 32 is easiest).",
+            "Chase Brown vs CAR: favourable RB matchup (32/32; 32 is easiest)."
+          ],
+          "teamName": "Tampa B'AH",
+          "avatar": "f1b56725760cf29597018dc4f9715a14",
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "lineup": [
+            {
+              "name": "Joe Burrow",
+              "position": "QB",
+              "points": 22.23,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jahmyr Gibbs",
+              "position": "RB",
+              "points": 21.53,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Chase Brown",
+              "position": "RB",
+              "points": 14.18,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Luther Burden III",
+              "position": "WR",
+              "points": 13.91,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Stefon Diggs",
+              "position": "WR",
+              "points": 11.75,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Brock Bowers",
+              "position": "TE",
+              "points": 16.15,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jason Myers",
+              "position": "K",
+              "points": 7.6,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Green Bay Packers",
+              "position": "DEF",
+              "points": 9.52,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jaylen Waddle",
+              "position": "WR",
+              "points": 11.75,
+              "locked": false,
+              "fromBench": false
+            }
+          ],
+          "adjustedLineup": [
+            {
+              "name": "Joe Burrow",
+              "position": "QB",
+              "points": 22.79,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jahmyr Gibbs",
+              "position": "RB",
+              "points": 19.6,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Chase Brown",
+              "position": "RB",
+              "points": 15.88,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Luther Burden III",
+              "position": "WR",
+              "points": 13.94,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jaylen Waddle",
+              "position": "WR",
+              "points": 12.21,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Brock Bowers",
+              "position": "TE",
+              "points": 17.71,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jason Myers",
+              "position": "K",
+              "points": 7.6,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Green Bay Packers",
+              "position": "DEF",
+              "points": 9.52,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Stefon Diggs",
+              "position": "WR",
+              "points": 12,
+              "locked": false,
+              "fromBench": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "teams": [
+        {
+          "id": 1,
+          "name": "Emmet Burns",
+          "color": "#26a653",
+          "baseTotal": 117.51,
+          "adjustedTotal": 120.88,
+          "banked": 0,
+          "missing": [],
+          "matchupNotes": [
+            "Anthony Richardson Sr. vs TEN: favourable QB matchup (32/32; 32 is easiest)."
+          ],
+          "teamName": "Burns XI",
+          "avatar": null,
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "lineup": [
+            {
+              "name": "Anthony Richardson Sr.",
+              "position": "QB",
+              "points": 15.03,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "D'Andre Swift",
+              "position": "RB",
+              "points": 13.21,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Kyren Williams",
+              "position": "RB",
+              "points": 12.73,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "Ja'Marr Chase",
+              "position": "WR",
+              "points": 18.91,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Carnell Tate",
+              "position": "WR",
+              "points": 15.49,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Travis Kelce",
+              "position": "TE",
+              "points": 11.41,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Tyler Bass",
+              "position": "K",
+              "points": 7.92,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Tampa Bay Buccaneers",
+              "position": "DEF",
+              "points": 8.11,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Nico Collins",
+              "position": "WR",
+              "points": 14.7,
+              "locked": false,
+              "fromBench": false
+            }
+          ],
+          "adjustedLineup": [
+            {
+              "name": "Anthony Richardson Sr.",
+              "position": "QB",
+              "points": 16.84,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Kyren Williams",
+              "position": "RB",
+              "points": 14.14,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "D'Andre Swift",
+              "position": "RB",
+              "points": 13.25,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Ja'Marr Chase",
+              "position": "WR",
+              "points": 19.93,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Carnell Tate",
+              "position": "WR",
+              "points": 15.31,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Travis Kelce",
+              "position": "TE",
+              "points": 10.22,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Tyler Bass",
+              "position": "K",
+              "points": 7.92,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Tampa Bay Buccaneers",
+              "position": "DEF",
+              "points": 8.11,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Nico Collins",
+              "position": "WR",
+              "points": 15.16,
+              "locked": false,
+              "fromBench": false
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "Jack Ringrose",
+          "color": "#a691dd",
+          "baseTotal": 138.52,
+          "adjustedTotal": 138.68,
+          "banked": 28.2,
+          "missing": [],
+          "matchupNotes": [],
+          "teamName": "The Finest Wagyu",
+          "avatar": "96373266565b3d0902c13a295a3c2a1f",
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "lineup": [
+            {
+              "name": "Josh Allen",
+              "position": "QB",
+              "points": 22.3,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Christian McCaffrey",
+              "position": "RB",
+              "points": 28.2,
+              "locked": true,
+              "fromBench": false
+            },
+            {
+              "name": "Tony Pollard",
+              "position": "RB",
+              "points": 18.53,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Justin Jefferson",
+              "position": "WR",
+              "points": 18.29,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jameson Williams",
+              "position": "WR",
+              "points": 11.19,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Harold Fannin Jr.",
+              "position": "TE",
+              "points": 10.78,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Trey Smack",
+              "position": "K",
+              "points": 8.21,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Washington Commanders",
+              "position": "DEF",
+              "points": 7.81,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Derrick Henry",
+              "position": "RB",
+              "points": 13.21,
+              "locked": false,
+              "fromBench": false
+            }
+          ],
+          "adjustedLineup": [
+            {
+              "name": "Josh Allen",
+              "position": "QB",
+              "points": 22.57,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Christian McCaffrey",
+              "position": "RB",
+              "points": 28.2,
+              "locked": true,
+              "fromBench": false
+            },
+            {
+              "name": "Tony Pollard",
+              "position": "RB",
+              "points": 18.56,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Justin Jefferson",
+              "position": "WR",
+              "points": 18.86,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Khalil Shakir",
+              "position": "WR",
+              "points": 10.86,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "Harold Fannin Jr.",
+              "position": "TE",
+              "points": 10.57,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Trey Smack",
+              "position": "K",
+              "points": 8.21,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Washington Commanders",
+              "position": "DEF",
+              "points": 7.81,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Derrick Henry",
+              "position": "RB",
+              "points": 13.04,
+              "locked": false,
+              "fromBench": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "teams": [
+        {
+          "id": 2,
+          "name": "Niall Murray",
+          "color": "#b8dfc3",
+          "baseTotal": 123.43,
+          "adjustedTotal": 125.75,
+          "banked": 15.6,
+          "missing": [],
+          "matchupNotes": [
+            "Matthew Stafford vs DAL: favourable QB matchup (30/32; 32 is easiest)."
+          ],
+          "teamName": "Mahomes-lander n The Boys",
+          "avatar": "4f4090e5e9c3941414db40a871e3e909",
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "lineup": [
+            {
+              "name": "Matthew Stafford",
+              "position": "QB",
+              "points": 17.77,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Kenneth Walker III",
+              "position": "RB",
+              "points": 23,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Breece Hall",
+              "position": "RB",
+              "points": 12.58,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Chris Olave",
+              "position": "WR",
+              "points": 13.45,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Mike Evans",
+              "position": "WR",
+              "points": 15.6,
+              "locked": true,
+              "fromBench": false
+            },
+            {
+              "name": "Isaiah Likely",
+              "position": "TE",
+              "points": 13.27,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Spencer Shrader",
+              "position": "K",
+              "points": 9.55,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jacksonville Jaguars",
+              "position": "DEF",
+              "points": 5.67,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Parker Washington",
+              "position": "WR",
+              "points": 12.54,
+              "locked": false,
+              "fromBench": false
+            }
+          ],
+          "adjustedLineup": [
+            {
+              "name": "Matthew Stafford",
+              "position": "QB",
+              "points": 19.78,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Kenneth Walker III",
+              "position": "RB",
+              "points": 23.05,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Breece Hall",
+              "position": "RB",
+              "points": 12.9,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Chris Olave",
+              "position": "WR",
+              "points": 13.28,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Mike Evans",
+              "position": "WR",
+              "points": 15.6,
+              "locked": true,
+              "fromBench": false
+            },
+            {
+              "name": "Isaiah Likely",
+              "position": "TE",
+              "points": 13.48,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Spencer Shrader",
+              "position": "K",
+              "points": 9.55,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jacksonville Jaguars",
+              "position": "DEF",
+              "points": 5.67,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Parker Washington",
+              "position": "WR",
+              "points": 12.44,
+              "locked": false,
+              "fromBench": false
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "Aidan Murphy",
+          "color": "#f2d43d",
+          "baseTotal": 113.54,
+          "adjustedTotal": 117.13,
+          "banked": 0,
+          "missing": [],
+          "matchupNotes": [
+            "Kirk Cousins vs DET: favourable QB matchup (31/32; 32 is easiest).",
+            "T.J. Hockenson vs DET: favourable TE matchup (32/32; 32 is easiest)."
+          ],
+          "teamName": "BurrowMeDickinYoAss",
+          "avatar": "b56f726e782d46df668d11e45de5e42e",
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "lineup": [
+            {
+              "name": "Kirk Cousins",
+              "position": "QB",
+              "points": 16.99,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "James Cook III",
+              "position": "RB",
+              "points": 19.47,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Travis Etienne Jr.",
+              "position": "RB",
+              "points": 10.94,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Drake London",
+              "position": "WR",
+              "points": 17.67,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Omar Cooper Jr.",
+              "position": "WR",
+              "points": 10.35,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "T.J. Hockenson",
+              "position": "TE",
+              "points": 11.63,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Will Reichard",
+              "position": "K",
+              "points": 9.09,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Minnesota Vikings",
+              "position": "DEF",
+              "points": 7.05,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "DK Metcalf",
+              "position": "WR",
+              "points": 10.35,
+              "locked": false,
+              "fromBench": true
+            }
+          ],
+          "adjustedLineup": [
+            {
+              "name": "Kirk Cousins",
+              "position": "QB",
+              "points": 18.98,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "James Cook III",
+              "position": "RB",
+              "points": 19.54,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Travis Etienne Jr.",
+              "position": "RB",
+              "points": 10.07,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Drake London",
+              "position": "WR",
+              "points": 18.22,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "DK Metcalf",
+              "position": "WR",
+              "points": 10.77,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "T.J. Hockenson",
+              "position": "TE",
+              "points": 13.03,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Will Reichard",
+              "position": "K",
+              "points": 9.09,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Minnesota Vikings",
+              "position": "DEF",
+              "points": 7.05,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Omar Cooper Jr.",
+              "position": "WR",
+              "points": 10.38,
+              "locked": false,
+              "fromBench": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "teams": [
+        {
+          "id": 7,
+          "name": "Joe Ennis",
+          "color": "#4b4f9a",
+          "baseTotal": 125.61,
+          "adjustedTotal": 123.06,
+          "banked": 22.58,
+          "missing": [],
+          "matchupNotes": [
+            "Amon-Ra St. Brown vs MIN: difficult WR matchup (3/32; 32 is easiest)."
+          ],
+          "teamName": "D'onta FourMore!",
+          "avatar": "b319fdf8b7b5b0359d3c78622ba4d70c",
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "lineup": [
+            {
+              "name": "Brock Purdy",
+              "position": "QB",
+              "points": 22.58,
+              "locked": true,
+              "fromBench": false
+            },
+            {
+              "name": "Zach Charbonnet",
+              "position": "RB",
+              "points": 13.9,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Cam Skattebo",
+              "position": "RB",
+              "points": 12.17,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Matthew Golden",
+              "position": "WR",
+              "points": 17.98,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Amon-Ra St. Brown",
+              "position": "WR",
+              "points": 17.49,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Pat Freiermuth",
+              "position": "TE",
+              "points": 9.86,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "Drew Stevens",
+              "position": "K",
+              "points": 8.21,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Seattle Seahawks",
+              "position": "DEF",
+              "points": 9.4,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Malik Nabers",
+              "position": "WR",
+              "points": 14.02,
+              "locked": false,
+              "fromBench": false
+            }
+          ],
+          "adjustedLineup": [
+            {
+              "name": "Brock Purdy",
+              "position": "QB",
+              "points": 22.58,
+              "locked": true,
+              "fromBench": false
+            },
+            {
+              "name": "Zach Charbonnet",
+              "position": "RB",
+              "points": 13.67,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Cam Skattebo",
+              "position": "RB",
+              "points": 11.62,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Matthew Golden",
+              "position": "WR",
+              "points": 17.36,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Amon-Ra St. Brown",
+              "position": "WR",
+              "points": 15.97,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Pat Freiermuth",
+              "position": "TE",
+              "points": 10.63,
+              "locked": false,
+              "fromBench": true
+            },
+            {
+              "name": "Drew Stevens",
+              "position": "K",
+              "points": 8.21,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Seattle Seahawks",
+              "position": "DEF",
+              "points": 9.4,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Malik Nabers",
+              "position": "WR",
+              "points": 13.62,
+              "locked": false,
+              "fromBench": false
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "David Sharpe",
+          "color": "#65c9d6",
+          "baseTotal": 100.84,
+          "adjustedTotal": 101.65,
+          "banked": 8.6,
+          "missing": [],
+          "matchupNotes": [
+            "Konata Mumpfield vs DAL: favourable WR matchup (30/32; 32 is easiest)."
+          ],
+          "teamName": "Burkeys Teur",
+          "avatar": "8f7ccd0c2049b60f76a78ae0af004ac2",
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "lineup": [
+            {
+              "name": "Jordan Love",
+              "position": "QB",
+              "points": 20.99,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jordan Mason",
+              "position": "RB",
+              "points": 9.82,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Omarion Hampton",
+              "position": "RB",
+              "points": 8.6,
+              "locked": true,
+              "fromBench": false
+            },
+            {
+              "name": "Tetairoa McMillan",
+              "position": "WR",
+              "points": 16.48,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Rashee Rice",
+              "position": "WR",
+              "points": 10.61,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Tyler Warren",
+              "position": "TE",
+              "points": 11.55,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Justin Tucker",
+              "position": "K",
+              "points": 7.93,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Philadelphia Eagles",
+              "position": "DEF",
+              "points": 4.4,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Konata Mumpfield",
+              "position": "WR",
+              "points": 10.46,
+              "locked": false,
+              "fromBench": false
+            }
+          ],
+          "adjustedLineup": [
+            {
+              "name": "Jordan Love",
+              "position": "QB",
+              "points": 21.07,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Jordan Mason",
+              "position": "RB",
+              "points": 9.78,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Omarion Hampton",
+              "position": "RB",
+              "points": 8.6,
+              "locked": true,
+              "fromBench": false
+            },
+            {
+              "name": "Tetairoa McMillan",
+              "position": "WR",
+              "points": 16.07,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Konata Mumpfield",
+              "position": "WR",
+              "points": 11.45,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Tyler Warren",
+              "position": "TE",
+              "points": 11.03,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Justin Tucker",
+              "position": "K",
+              "points": 7.93,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Philadelphia Eagles",
+              "position": "DEF",
+              "points": 4.4,
+              "locked": false,
+              "fromBench": false
+            },
+            {
+              "name": "Rashee Rice",
+              "position": "WR",
+              "points": 11.32,
+              "locked": false,
+              "fromBench": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

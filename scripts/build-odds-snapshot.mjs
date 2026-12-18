@@ -286,6 +286,7 @@ const buildLineup = lineupBasis === 'best' ? bestLineup : setLineup;
 
 const byMatchup = new Map();
 for (const m of matchups) {
+  if (m.matchup_id == null) continue; // Playoff bye
   byMatchup.set(m.matchup_id, [...(byMatchup.get(m.matchup_id) ?? []), m]);
 }
 const round = (n) => Math.round(n * 100) / 100;

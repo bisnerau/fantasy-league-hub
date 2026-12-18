@@ -6,6 +6,7 @@ import { weekSevenReviewPublishedAt } from './newsletters/2026-week-7';
 
 import { weekEightReviewPublishedAt } from './newsletters/2026-week-8';
 import { weekThirteenReviewPublishedAt } from './newsletters/2026-week-13';
+import { weekFourteenReviewPublishedAt } from './newsletters/2026-week-14';
 
 export type FlagOnThePlay = {
   leagueId: string;
@@ -25,6 +26,17 @@ export type FlagOnThePlay = {
 // Authored with Tuesday's reviews from verified Sleeper stats; never generated.
 // One flag per league/week at most, shown only once that week has settled.
 export const flagsOnThePlay: readonly FlagOnThePlay[] = [
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 14,
+    rosterId: 6,
+    manager: 'Alan Horgan',
+    call: 'Illegal use of the decimal point',
+    text: 'Alan finished 2.42 behind Jack on season points. In hindsight, starting Nix (17.16) over Burrow (14.68) would have put him third by 0.06 and sent Jack to play Keenan instead.',
+    penalty: 'Six hundredths of a yard and a reprint of the bracket',
+    publishedAt: weekFourteenReviewPublishedAt,
+  },
   {
     leagueId: '1389706813993160704',
     season: '2026',

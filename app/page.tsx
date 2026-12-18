@@ -106,11 +106,9 @@ export default async function DashboardPage() {
     : undefined;
   const flag = settled ? getFlagOnThePlay(settled) : null;
   const teams = new Map(
-    predictions.matchups.flatMap((m) =>
-      [m.home, m.away].map(
-        ({ rosterId, teamName, avatar }) =>
-          [rosterId, { teamName, avatar }] as const,
-      ),
+    data.standings.map(
+      ({ rosterId, teamName, avatar }) =>
+        [rosterId, { teamName, avatar }] as const,
     ),
   );
   const showTicket = Boolean(

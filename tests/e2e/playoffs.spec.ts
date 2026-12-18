@@ -89,13 +89,13 @@ for (const width of [320, 390, 1440])
     await expect(page.locator('.pc-team')).toHaveCount(12);
     const picture = page.locator('.pc-playoff-picture');
     await expect(picture.locator('img')).toBeVisible();
-    await expect(picture.locator('img')).toHaveJSProperty('naturalWidth', 1671);
+    await expect(picture.locator('img')).toHaveJSProperty('naturalWidth', 1670);
     await expect(picture.locator('a')).toHaveAttribute(
       'href',
-      '/playoffs/2026-week-11-playoff-picture.png',
+      '/playoffs/2026-week-13-playoff-picture.png',
     );
     await expect(picture.locator('figcaption')).toContainText(
-      'Week 11 snapshot',
+      'Week 13 snapshot',
     );
     await expect(page.locator('main')).not.toContainText('Manager');
     await expect(page.locator('.pc-team > summary').first()).toContainText(
@@ -367,4 +367,41 @@ test('no valid snapshot shows unavailable and no made-up probabilities', async (
   await page.goto('/playoff-chances');
   await expect(page.getByText('Forecast unavailable.')).toBeVisible();
   await expect(page.locator('.pc-team')).toHaveCount(0);
+});
+
+test('the final MAC 12 table replaces the forecast graphic with the Week 15 draw', async ({
+  page,
+}) => {
+  const finalInput = {
+    ...input,
+    leagueId: '1389706813993160704',
+    regularSeasonWeeks: 14,
+    completedThrough: 14,
+    fixtures: [],
+    lineups: [],
+  };
+  await page.route('**/api/playoff-chances', (route) =>
+    route.fulfill({
+      json: {
+        snapshot: {
+          id: 'final',
+          input: finalInput,
+          result: simulate(finalInput),
+        },
+        previous: null,
+        stale: false,
+        notice: null,
+      },
+    }),
+  );
+  await page.goto('/playoff-chances');
+  const games = page.getByRole('region', { name: 'Week 15 fixtures' });
+  await expect(games.getByRole('link')).toHaveCount(4);
+  for (const id of [1, 2, 4, 5]) {
+    await expect(
+      games.locator(`a[href="/matchups?week=15#matchup-${id}"]`),
+    ).toBeVisible();
+  }
+  await expect(page.locator('.pc-playoff-picture')).toHaveCount(0);
+  await expect(page.locator('.pc-team')).toHaveCount(12);
 });

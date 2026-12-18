@@ -107,3 +107,24 @@ test('the weekly table explains odds scoring in a priced week', async ({
     ),
   ).toBeVisible();
 });
+
+test('the practice docket needs one pick per fixture, excluding byes', async ({
+  page,
+}) => {
+  await page.goto('/odds-playground');
+  const games = page.locator('article[id^="trial-matchup-"]');
+  const play = page.getByRole('button', { name: 'Play out the week' });
+  const total = await games.count();
+  expect(total).toBeGreaterThan(0);
+  for (const game of await games.all()) {
+    await expect(play).toBeDisabled();
+    await game
+      .getByRole('button', { name: /^Pick / })
+      .first()
+      .click();
+  }
+  await expect(page.getByText(`${total}/${total} picks made`)).toBeVisible();
+  await play.click();
+  const docket = page.getByRole('region', { name: 'Your practice docket' });
+  await expect(docket).toContainText(`${total} selections · demo results`);
+});

@@ -14,7 +14,7 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import sample from '@/lib/data/experiments/odds-week-fourteen.json';
+import sample from '@/lib/data/experiments/odds-week-fifteen.json';
 import { matchupNewsletters } from '@/lib/data/matchup-newsletters';
 import { matchOfTheWeekSelections } from '@/lib/data/match-of-the-week';
 import { fractionalOdds } from '@/lib/predictions/fractional-odds';
@@ -243,7 +243,7 @@ export function OddsPlayground() {
             </p>
             <DriveTracker
               picks={selectedCount}
-              total={6}
+              total={matchups.length}
               banker={false}
               showBanker={false}
             />
@@ -262,7 +262,8 @@ export function OddsPlayground() {
           <div>
             <p className="text-sm font-semibold">Your practice picks</p>
             <p className="mt-1 text-xs text-muted-foreground">
-              {selectedCount} of 6 picked · no changes to the real competition
+              {selectedCount} of {matchups.length} picked · no changes to the
+              real competition
             </p>
           </div>
           {results ? (
@@ -274,7 +275,7 @@ export function OddsPlayground() {
             <button
               type="button"
               className={cn(actionClass, 'border-primary/40 text-primary')}
-              disabled={selectedCount !== 6}
+              disabled={selectedCount !== matchups.length}
               onClick={() => simulate('random')}
             >
               <Dices className="size-4" aria-hidden="true" />
@@ -455,8 +456,8 @@ export function OddsPlayground() {
         </div>
         {!results ? (
           <p className="px-5 py-8 text-sm leading-6 text-muted-foreground">
-            Pick all six games and play out the week to compare your calls with
-            the favourites and underdogs.
+            Pick all {matchups.length} games and play out the week to compare
+            your calls with the favourites and underdogs.
           </p>
         ) : (
           <>
@@ -498,7 +499,8 @@ export function OddsPlayground() {
                       {row.name}
                     </span>
                     <span className="block text-[11px] text-muted-foreground">
-                      {row.correct}/6 correct · same simulated results
+                      {row.correct}/{matchups.length} correct · same simulated
+                      results
                     </span>
                   </span>
                   <span className="font-mono text-base font-bold text-primary">
@@ -544,7 +546,7 @@ export function OddsPlayground() {
             <p className="slip-title">
               {results
                 ? `Returned ${points(earned)} pts`
-                : `${selectedCount}/6 picks made`}
+                : `${selectedCount}/${matchups.length} picks made`}
             </p>
             <p className="slip-meta">
               {results
@@ -600,7 +602,7 @@ function TrialDocket({
       <div className="docket-paper">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <p className="docket-head">MAC 12 · WK 4</p>
+            <p className="docket-head">MAC 12 · WK {sample.week}</p>
             <p className="docket-sub">
               {count} selections · {results ? 'demo results' : 'practice slip'}
             </p>
@@ -681,12 +683,14 @@ function TrialDocket({
         ) : (
           <button
             type="button"
-            disabled={count !== 6}
+            disabled={count !== matchups.length}
             className="slip-action mt-4 w-full justify-center disabled:opacity-40"
             onClick={onSimulate}
           >
             <Dices className="size-4" aria-hidden="true" />
-            {count === 6 ? 'Play out the week' : `${6 - count} picks to go`}
+            {count === matchups.length
+              ? 'Play out the week'
+              : `${matchups.length - count} picks to go`}
           </button>
         )}
       </div>
@@ -791,7 +795,7 @@ function RapidTrial({
                 aria-hidden="true"
               />
               <p className="mt-3 text-sm text-muted-foreground">
-                All six calls are on your practice slip.
+                All {matchups.length} calls are on your practice slip.
               </p>
               <DrawerClose className="slip-action mx-auto mt-5">
                 Back to the slip

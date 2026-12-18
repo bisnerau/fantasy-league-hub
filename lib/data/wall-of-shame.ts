@@ -12,9 +12,9 @@ export const activeForfeit = {
   year: 2026,
   title: 'The Away Day',
   status: 'Locked in',
-  loser: 'To be determined',
+  loser: 'Tommy O’Brien',
   summary:
-    'Last place is leaving town, taking the champion along for the ride and documenting every glorious detail.',
+    'Tommy and Hugo both finished 3–11. Tommy scored 37.36 fewer points, so he’s taking a life-size cardboard copy of the next champion on the Away Day.',
   requirements: [
     {
       title: 'Travel the hard way',

@@ -196,6 +196,10 @@ export function PlayoffChances({
         </a>
       </div>
     );
+  const draw =
+    result.final &&
+    input.season === 2026 &&
+    input.leagueId === '1389706813993160704';
   const isScenario = hypothetical && !!current;
   const absoluteStakes = insights?.stakes.filter(
     (s) => s.label !== 'Big swing game',
@@ -242,14 +246,22 @@ export function PlayoffChances({
     <div className="playoff-page">
       <div className="pc-intro">
         <header className="pc-hero">
-          <p className="ui-kicker">MAC 12 · THE RUN-IN</p>
+          <p className="ui-kicker">
+            MAC 12 · {draw ? 'WEEK 15' : 'THE RUN-IN'}
+          </p>
           <h1>
-            Playoff Chances<span>.</span>
+            {draw ? 'The playoff draw' : 'Playoff Chances'}
+            <span>.</span>
           </h1>
-          <p>Six spots. One wooden spoon.</p>
+          <p>
+            {draw
+              ? 'Shane and Karl have first-round byes.'
+              : 'Six spots. One wooden spoon.'}
+          </p>
           <p className="pc-season-note">
-            {input.regularSeasonWeeks - input.completedThrough} weeks left · Top
-            six qualify
+            {draw
+              ? 'Tommy loses the 3–11 tiebreak to Hugo by 37.36 points.'
+              : `${input.regularSeasonWeeks - input.completedThrough} weeks left · Top six qualify`}
           </p>
         </header>
         <p className="pc-updated">
@@ -266,7 +278,7 @@ export function PlayoffChances({
           · Irish time
         </p>
         <nav className="pc-jump-links" aria-label="Playoff page sections">
-          <a href="#pc-odds">Odds</a>
+          <a href="#pc-odds">{draw ? 'Final table' : 'Odds'}</a>
           {!result.final && (
             <>
               <a href="#pc-bubble">Bubble</a>
@@ -288,42 +300,109 @@ export function PlayoffChances({
           {error}
         </p>
       )}
-      {result.final && (
+      {result.final && !draw && (
         <p className="notice">
           The regular season is complete. Any exact standings ties await
           Sleeper’s official resolution; future scenarios are closed.
         </p>
       )}
-      <figure className="pc-playoff-picture">
-        <a
-          href="/playoffs/2026-week-13-playoff-picture.png"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Open the Week 13 playoff picture full size in a new tab"
+      {draw ? (
+        <section
+          aria-label="Week 15 fixtures"
+          className="grid gap-4 md:grid-cols-2"
         >
-          <Image
-            src="/playoffs/2026-week-13-playoff-picture.png"
-            width={1670}
-            height={941}
-            unoptimized
-            alt="MAC 12 Week 13 playoff standings with team logos: Whos Throwing Diggs, Pronouns Who Dey, Tampa B’AH and Cooper Kupp Mah Balls leading the way; The Finest Wagyu and Burns XI looking over their shoulder; D’onta FourMore! and Mahomes-lander n The Boys sniffing around."
-          />
-          <span>Tap to view full size ↗</span>
-        </a>
-        <figcaption>
-          Week 13 snapshot · 1 Dec 2026, 10:14 Irish time. The graphic stays
-          fixed; the odds below update with the forecast and your scenario
-          picks.
-        </figcaption>
-      </figure>
+          {[
+            {
+              title: 'Championship',
+              games: [
+                [
+                  1,
+                  '#4 Alan Horgan v #5 Andrew Keenan',
+                  'Winner faces #1 Shane Marmion',
+                ],
+                [
+                  2,
+                  '#3 Jack Ringrose v #6 Emmet Burns',
+                  'Winner faces #2 Karl Moroney',
+                ],
+              ],
+            },
+            {
+              title: 'Consolation',
+              games: [
+                [
+                  4,
+                  '#8 Aidan Murphy v #9 Niall Murray',
+                  'First-round bye for Tommy O’Brien',
+                ],
+                [
+                  5,
+                  '#7 Joe Ennis v #10 David Sharpe',
+                  'First-round bye for Hugo Walsh',
+                ],
+              ],
+            },
+          ].map(({ title, games }) => (
+            <div
+              className="rounded-lg border border-border bg-card p-4"
+              key={title}
+            >
+              <h2 className="ui-kicker">{title}</h2>
+              {games.map(([id, names, note]) => (
+                <a
+                  key={id}
+                  href={`/matchups?week=15#matchup-${id}`}
+                  className="mt-3 block border-t border-border pt-3 hover:underline"
+                >
+                  <strong>{names} ↗</strong>
+                  <span className="mt-1 block text-sm text-muted-foreground">
+                    {note}
+                  </span>
+                </a>
+              ))}
+            </div>
+          ))}
+        </section>
+      ) : (
+        <figure className="pc-playoff-picture">
+          <a
+            href="/playoffs/2026-week-13-playoff-picture.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open the Week 13 playoff picture full size in a new tab"
+          >
+            <Image
+              src="/playoffs/2026-week-13-playoff-picture.png"
+              width={1670}
+              height={941}
+              unoptimized
+              alt="MAC 12 Week 13 playoff standings with team logos: Whos Throwing Diggs, Pronouns Who Dey, Tampa B’AH and Cooper Kupp Mah Balls leading the way; The Finest Wagyu and Burns XI looking over their shoulder; D’onta FourMore! and Mahomes-lander n The Boys sniffing around."
+            />
+            <span>Tap to view full size ↗</span>
+          </a>
+          <figcaption>
+            Week 13 snapshot · 1 Dec 2026, 10:14 Irish time. The graphic stays
+            fixed; the odds below update with the forecast and your scenario
+            picks.
+          </figcaption>
+        </figure>
+      )}
       <div id="pc-odds" className="pc-odds-controls">
         <div className="pc-section-heading">
           <div>
             <p className="ui-kicker">
-              {isScenario ? 'IN THIS SCENARIO' : 'PUBLISHED FORECAST'}
+              {draw
+                ? 'REGULAR SEASON'
+                : isScenario
+                  ? 'IN THIS SCENARIO'
+                  : 'PUBLISHED FORECAST'}
             </p>
             <h2>
-              {view === 'race' ? 'The race for six' : 'Finishing positions'}
+              {view === 'race'
+                ? draw
+                  ? 'Final table'
+                  : 'The race for six'
+                : 'Finishing positions'}
             </h2>
           </div>
           <label>
@@ -392,7 +471,9 @@ export function PlayoffChances({
         hidden={view !== 'race'}
       >
         <p className="pc-section-intro">
-          Top six qualify. Last means 12th. Tap a team for fixtures.
+          {draw
+            ? 'All 14 rounds complete. The top six qualified for the championship.'
+            : 'Top six qualify. Last means 12th. Tap a team for fixtures.'}
         </p>
         <div className="pc-table">
           <div className="pc-table-head">

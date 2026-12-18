@@ -1,22 +1,13 @@
-import Image from 'next/image';
-import { ArrowRight, Skull } from 'lucide-react';
+import { ArrowRight, Ship, Skull } from 'lucide-react';
 import { TearReveal } from '@/components/effects/tear-reveal';
-import { forfeits } from '@/lib/data/wall-of-shame';
+import { activeForfeit } from '@/lib/data/wall-of-shame';
 
-/** Last season's wooden spoon, under a sticker you peel back. */
+/** The current wooden spoon, under a sticker you peel back. */
 export function ShameSticker() {
-  const latest = [...forfeits].sort((a, b) => b.year - a.year)[0];
-  if (!latest)
-    return (
-      <a href="/wall-of-shame" className="shame-tile">
-        <Skull className="size-5" aria-hidden="true" />
-        <span className="mt-auto font-bold">The Wall of Shame</span>
-      </a>
-    );
   return (
     <section aria-labelledby="shame-title" className="shame-tile">
       <h2 id="shame-title" className="sr-only">
-        Wall of Shame: the {latest.year} wooden spoon
+        Wall of Shame: the {activeForfeit.year} wooden spoon
       </h2>
       <TearReveal
         variant="sticker"
@@ -28,7 +19,7 @@ export function ShameSticker() {
               Wooden spoon
             </span>
             <span className="block font-heading text-3xl font-black leading-none">
-              {latest.year}
+              {activeForfeit.year}
             </span>
             <span className="mt-3 block text-[11px] text-muted-foreground">
               Peel to reveal ←
@@ -37,26 +28,16 @@ export function ShameSticker() {
         }
       >
         <div className="flex h-full flex-col">
-          {latest.image && (
-            <div className="relative aspect-[4/3] overflow-hidden rounded-md">
-              <Image
-                src={latest.image}
-                alt={`${latest.managerName || latest.teamName} - ${latest.year} forfeit`}
-                fill
-                unoptimized
-                className="object-cover object-[50%_65%]"
-              />
-            </div>
-          )}
-          <p className="mt-2 font-bold leading-tight">{latest.managerName}</p>
-          <p className="line-clamp-3 text-xs leading-5 text-muted-foreground">
-            {latest.forfeit}
+          <Ship className="mb-3 size-8 text-primary" aria-hidden="true" />
+          <p className="font-bold leading-tight">{activeForfeit.loser}</p>
+          <p className="mt-2 text-xs text-muted-foreground">
+            {activeForfeit.title}
           </p>
           <a
             href="/wall-of-shame"
             className="clubhouse-text-link mt-auto min-h-11 text-xs"
           >
-            See the evidence <ArrowRight className="size-3.5" />
+            See the forfeit <ArrowRight className="size-3.5" />
           </a>
         </div>
       </TearReveal>

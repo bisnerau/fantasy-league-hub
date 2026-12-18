@@ -186,7 +186,7 @@ export function PicksHero({
                     Save a winner, then hold it to make it your Banker.{' '}
                     {priced
                       ? 'A correct Banker pays double its odds: a 3/1 Banker returns 8 points instead of 4. Wrong or tied: 0.'
-                      : 'A correct Banker earns 2 points total; other correct picks earn 1. Wrong or tied: 0. Maximum 7 points from six games.'}
+                      : `A correct Banker earns 2 points total. Other correct picks earn 1. Wrong or tied picks earn 0. Maximum ${data.matchups.length + 1} points from ${data.matchups.length} games.`}
                   </p>
                   <p className="mt-2 text-muted-foreground">
                     Your Banker stays private and locks with your picks.

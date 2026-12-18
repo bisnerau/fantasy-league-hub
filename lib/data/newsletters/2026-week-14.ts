@@ -2,6 +2,27 @@ import type { MatchupNewsletter } from '../matchup-newsletters';
 
 export const weekFourteenPublishedAt = '2026-12-11T09:21:30Z';
 
+export const weekFourteenReviewPublishedAt = '2026-12-18T14:52:25Z';
+
+const reviewSources = [
+  {
+    label: 'Sleeper · Week 14 finals, starters and bench',
+    url: 'https://api.sleeper.app/v1/league/1389706813993160704/matchups/14',
+  },
+  {
+    label: 'Sleeper · Final records and season points',
+    url: 'https://api.sleeper.app/v1/league/1389706813993160704/rosters',
+  },
+  {
+    label: 'Sleeper · Week 14 transactions',
+    url: 'https://api.sleeper.app/v1/league/1389706813993160704/transactions/14',
+  },
+  {
+    label: 'Sleeper · Championship draw',
+    url: 'https://api.sleeper.app/v1/league/1389706813993160704/winners_bracket',
+  },
+];
+
 const sleeperSources = [
   {
     label: 'Sleeper · Friday Week 14 selected lineups and Thursday points',
@@ -31,6 +52,30 @@ export const weekFourteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 1,
     homeRosterId: 10,
     awayRosterId: 11,
+    review: {
+      version: 1,
+      editorial: true,
+      publishedAt: weekFourteenReviewPublishedAt,
+      headline:
+        'Dave finally breaks a hundred. Shane brings two lads worth 81.60.',
+      summary:
+        'Shane beats Dave 169.36–103.68 to take first place. Sharpe needed a win and a favour from Keenan. He got neither, although Jordan Love made a decent fist of doing both jobs himself.',
+      sections: [
+        {
+          title: 'Eleven points seemed a decent start',
+          text: 'We gave Jordan Mason’s Thursday eleven a fair bit of attention last Friday. Jaxon Smith-Njigba scored 42.10 and Chuba Hubbard added 39.50. Take those two out and Shane would still have had 87.76. Put either one back in and he beats Dave with a space to spare. CeeDee Lamb picked a lovely week to have off.',
+        },
+        {
+          title: 'The season in miniature',
+          text: 'Love delivered 29.28 and McMillan another 18.10. Dave had won the previous week with 99.46 and lost this one by 65.68 despite improving on it. Sharpe finishes 6–8, level on wins with three other managers. A league-low 1,342.38 points leaves Dave tenth.',
+        },
+        {
+          title: 'The Friday call: Shane Marmion — correct',
+          text: 'We backed the depth and got the highest score of the week. Joe’s win over Karl put the two leaders level at 10–4. Shane won the tiebreak by 292.46 points. For once Marmion can leave the lineup alone for an entire weekend with the full blessing of MAC 12.',
+        },
+      ],
+      sources: reviewSources,
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -75,6 +120,30 @@ export const weekFourteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 2,
     homeRosterId: 1,
     awayRosterId: 3,
+    review: {
+      version: 1,
+      editorial: true,
+      publishedAt: weekFourteenReviewPublishedAt,
+      headline:
+        'Seven years in a row. Burns will be sending out attendance certificates.',
+      summary:
+        'Match of the Week ends 147.00–106.24 to Burns. The commissioner takes sixth with the only 7–7 record in the league. Our pick to end his perfect playoff run lost by 40.76.',
+      sections: [
+        {
+          title: 'The waiver office wins its own inquiry',
+          text: 'Anthony Richardson, RJ Harvey and the Tampa Bay defence cost Burns four dollars between them. They scored 53.60. Last Friday we were checking whether he’d even filled the defence slot. By the finish those three alone had covered the entire winning margin and left enough for another go at the wire.',
+        },
+        {
+          title: 'Keenan gets eighteen from his stand-in kicker',
+          text: 'Jason Sanders did a tremendous impression of Brandon Aubrey. Unfortunately for Andrew, Saquon Barkley and DeVonta Smith combined for 6.10. Even with hindsight, swapping in Jacobs for Barkley and Odunze for Smith adds 22.30 and still leaves Keenan 18.46 short. Goff’s 25.84 deserved a closer game.',
+        },
+        {
+          title: 'The Friday call: Andrew Keenan — wrong',
+          text: 'We took the man on four straight wins at 8/11. Burns got 46.20 from Tate and Kelce alone and spared himself the indignity of asking Shane for a favour. Joe scored more than the commissioner this week and across the season. Burns has the extra win, a seventh straight playoff appearance and a date with Jack. Appeals go to Emmet Burns.',
+        },
+      ],
+      sources: reviewSources,
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -127,6 +196,30 @@ export const weekFourteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 3,
     homeRosterId: 8,
     awayRosterId: 12,
+    review: {
+      version: 1,
+      editorial: true,
+      publishedAt: weekFourteenReviewPublishedAt,
+      headline:
+        'Murphy loses his perfect record. Hugo loses the match and escapes.',
+      summary:
+        'Aidan wins 140.04–107.98 for a third straight victory. His first season outside the championship bracket ends with Hugo considerably happier about eleventh than Murphy is about eighth.',
+      sections: [
+        {
+          title: 'Four down, plenty left',
+          text: 'We looked at Murphy’s Thursday lead of 31.34, counted four starters gone and decided Hugo had the bodies to catch him. James Cook and Drake London promptly supplied 53.30 between them. Add Jakobi Meyers’ 23.80 and it becomes quite difficult to pick a fight with the man’s team selection, even with 4.54 at quarterback.',
+        },
+        {
+          title: 'One eye on Tommy',
+          text: 'Jonathan Taylor’s 23.50 and Ladd McConkey’s eighteen helped Walsh outscore Tommy by 11.44. The two finished level on three wins. Hugo had started the weekend 25.92 points clear and finished 37.36 up. After a season spent hearing about Grafton Street, he gets to wave somebody else off on public transport.',
+        },
+        {
+          title: 'The Friday call: Hugo Walsh — wrong',
+          text: 'We got the winner wrong and the stakes backwards for the celebrations. Murphy beat Shane and Hugo in consecutive weeks and still couldn’t get past Burns. His five visits to the playoffs in five seasons end there. Joe, who once drafted for him, finishes one place above him in the same consolation bracket.',
+        },
+      ],
+      sources: reviewSources,
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -172,6 +265,29 @@ export const weekFourteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 4,
     homeRosterId: 5,
     awayRosterId: 7,
+    review: {
+      version: 1,
+      editorial: true,
+      publishedAt: weekFourteenReviewPublishedAt,
+      headline: 'Joe beats first place by 62.62 and finishes seventh.',
+      summary:
+        'Ennis wins 155.08–92.46 against Karl. He finishes 25.76 season points ahead of Burns and one win behind him. Karl loses first place, keeps the bye and gets a fortnight to explain the schedule.',
+      sections: [
+        {
+          title: 'The Sunday signing',
+          text: 'Joe picked up Raheim Sanders on Sunday morning and put him straight in for 22.70. Matthew Golden followed last week’s 25.60 with 25.40 and Amon-Ra St. Brown added 25.20. There’s the makings of a handy playoff team here. The unfortunate bit was putting it together in time for the consolation round.',
+        },
+        {
+          title: 'Karl has a legitimate complaint for once',
+          text: 'Moroney beat Tommy with 82 last week. This time even putting Bryce Young’s 28.18 in for Jayden Daniels’ 14.66 would have left him 49.10 behind. The five-game winning run ends with nobody in Karl’s starting nine reaching fifteen. Pickens and McBride can return from their byes just in time for Karl’s.',
+        },
+        {
+          title: 'The Friday call: Joe Ennis — correct',
+          text: 'The price made a 5–8 team favourite against the league leader and we went with it. Joe got the win and the Dave defeat he needed. Burns spoiled the rest. Fourth place has never looked so attractive.',
+        },
+      ],
+      sources: reviewSources,
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -221,6 +337,29 @@ export const weekFourteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 5,
     homeRosterId: 2,
     awayRosterId: 6,
+    review: {
+      version: 1,
+      editorial: true,
+      publishedAt: weekFourteenReviewPublishedAt,
+      headline: 'Eight vacancies filled. One champion beaten.',
+      summary:
+        'Niall had Kenneth Walker and eight gaps when we checked last Friday. He finished with nine starters and a 98.00–86.98 win over Alan. The champion closes the regular season with the lowest score of the week.',
+      sections: [
+        {
+          title: 'Applications closed',
+          text: 'Chris Olave scored 27.60 after managing precious little the week before. Isaiah Likely chipped in 19.60. Between them they supplied nearly half of Murray’s total, which was just as well given Trevor Lawrence’s 7.20. Niall has now beaten both managers who earned the first-round byes, and the reigning champion, in a six-win season.',
+        },
+        {
+          title: 'Two points and change',
+          text: 'Chase Brown made 21 for Alan. Chris Rodriguez and the Raiders defence contributed one between them. Horgan still finished 9–5 alongside Jack and Keenan, just 2.42 season points behind Ringrose. With hindsight, Bo Nix’s 17.16 in place of Burrow’s 14.68 would have moved Alan into third by six hundredths. He’d still have lost to Niall.',
+        },
+        {
+          title: 'The Friday call: Alan Horgan — wrong',
+          text: 'We gave the tightest game on the price sheet to Alan. Murray put a full side out and won by 11.02. Horgan gets Keenan in the first round and can give the weekly round-up as much space as he likes to that quarterback decision.',
+        },
+      ],
+      sources: reviewSources,
+    },
     preview: {
       version: 1,
       editorial: true,
@@ -274,6 +413,29 @@ export const weekFourteenReports: MatchupNewsletter[] = [
     sleeperMatchupId: 6,
     homeRosterId: 4,
     awayRosterId: 9,
+    review: {
+      version: 1,
+      editorial: true,
+      publishedAt: weekFourteenReviewPublishedAt,
+      headline: 'Tommy gets the Away Day. Jack gets Burns.',
+      summary:
+        'Ringrose wins 163.44–96.54 and takes third. Tommy and Hugo finish 3–11, with O’Brien last by 37.36 points. We’ll have to wait for the final to find out whose face goes on the cardboard.',
+      sections: [
+        {
+          title: 'The wrong man to meet in December',
+          text: 'Jack followed 159.58 with 163.44. Josh Allen scored 35.14 and Jameson Williams added 31.50. Together they came within 0.26 of matching the entire margin of victory. Ringrose needed every bit of that scoring to finish above Alan, who ended up just 2.42 behind him on season points.',
+        },
+        {
+          title: 'Where the trip was booked',
+          text: 'Cade Otton and DJ Moore put up 41.50 between them for Tommy. A win would have saved him because Hugo lost. With both beaten, Tommy needed to make up 25.92 on Walsh and instead gave away another 11.44. Only Shane scored enough to beat Jack this week.',
+        },
+        {
+          title: 'The Friday call: Jack Ringrose — correct',
+          text: 'That makes three right calls from six. Tommy’s third wooden spoon comes with a public transport itinerary, a life-size cutout of the eventual champion and a trip to the pub. He gets to eat the champion’s burger.',
+        },
+      ],
+      sources: reviewSources,
+    },
     preview: {
       version: 1,
       editorial: true,

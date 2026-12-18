@@ -10,9 +10,33 @@ import { weekElevenPublishedAt } from './newsletters/2026-week-11';
 import { weekTwelvePublishedAt } from './newsletters/2026-week-12';
 import { weekThirteenPublishedAt } from './newsletters/2026-week-13';
 import { weekFourteenPublishedAt } from './newsletters/2026-week-14';
+import { weekFifteenPublishedAt } from './newsletters/2026-week-15';
 
 // Preview-day homepage copy is separate from the frozen Tuesday ranking archive.
 const editions = [
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 15,
+    publishedAt: weekFifteenPublishedAt,
+    points: [
+      {
+        title: 'Shane and Karl put the feet up',
+        text: 'The top two finish 10–4. Shane gets the winner of Alan and Keenan. Karl gets Jack or Burns, with McCaffrey already worth 28.20 to Ringrose.',
+        href: '/playoff-chances',
+      },
+      {
+        title: 'Tommy is going on the Away Day',
+        text: 'Hugo lost to Murphy and still escaped. Both he and Tommy finished 3–11, separated by 37.36 points. The consolation bracket can’t change who has to buy the cardboard champion a burger.',
+        href: '/wall-of-shame',
+      },
+      {
+        title: 'Four picks, one Banker and two early kickoffs',
+        text: 'Seattle–Philadelphia starts Saturday at 22:00 and Chicago–Buffalo follows at 01:20 Sunday, Irish time. All four Friday previews and prices include Thursday’s game. Picks lock at 18:00 Irish time on Sunday 20 December.',
+        href: '/matchups?week=15',
+      },
+    ],
+  },
   {
     leagueId: '1389706813993160704',
     season: '2026',

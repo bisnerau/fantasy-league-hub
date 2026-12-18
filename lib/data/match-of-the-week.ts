@@ -10,6 +10,7 @@ import { weekElevenPublishedAt } from './newsletters/2026-week-11';
 import { weekTwelvePublishedAt } from './newsletters/2026-week-12';
 import { weekThirteenPublishedAt } from './newsletters/2026-week-13';
 import { weekFourteenPublishedAt } from './newsletters/2026-week-14';
+import { weekFifteenPublishedAt } from './newsletters/2026-week-15';
 
 export type MatchOfTheWeek = NewsletterKey & {
   selectedAt: string;
@@ -189,6 +190,19 @@ export const matchOfTheWeekSelections: readonly MatchOfTheWeek[] = [
       'Friday selection after Minnesota–New England: Burns is sixth at 6–7 with one fixture left to protect his perfect playoff attendance. Keenan is 9–4, has won four straight and still has a bye to chase. Neither has starter points banked.',
     buildUp:
       'Burns has recruited Richardson and Harvey and filled his defence slot with Tampa Bay at the final morning check. Keenan has covered Aubrey’s bye with Sanders; Watson and Smith remain injury checks. Our Friday call is Keenan at 8/11, with Burns 11/8. Dave is level with the commissioner on wins and three more managers wait one win behind. Burns would prefer the league’s final playoff place to require less collective supervision.',
+  },
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 15,
+    sleeperMatchupId: 1,
+    homeRosterId: 3,
+    awayRosterId: 6,
+    selectedAt: weekFifteenPublishedAt,
+    reason:
+      'Friday selection after San Francisco–Los Angeles. Alan beat Keenan by 4.46 in Week 7. Both finished 9–5 and neither has points banked. The defending champion’s first hurdle is the 2021 winner.',
+    buildUp:
+      'Keenan has averaged 125.96 over three weeks to Alan’s 105.19, but Jacobs missed practice on Thursday and two of Andrew’s bench options play on Saturday. Alan has Burrow, Gibbs and Bowers selected after limited work. We take Horgan at 8/15 against Keenan at 15/8. Shane gets the winner and a week to remind both of them what he scored last Sunday.',
   },
 ];
 
