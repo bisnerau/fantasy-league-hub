@@ -7,6 +7,7 @@ import { weekSevenReviewPublishedAt } from './newsletters/2026-week-7';
 import { weekEightReviewPublishedAt } from './newsletters/2026-week-8';
 import { weekThirteenReviewPublishedAt } from './newsletters/2026-week-13';
 import { weekFourteenReviewPublishedAt } from './newsletters/2026-week-14';
+import { weekFifteenReviewPublishedAt } from './newsletters/2026-week-15';
 
 export type FlagOnThePlay = {
   leagueId: string;
@@ -26,6 +27,17 @@ export type FlagOnThePlay = {
 // Authored with Tuesday's reviews from verified Sleeper stats; never generated.
 // One flag per league/week at most, shown only once that week has settled.
 export const flagsOnThePlay: readonly FlagOnThePlay[] = [
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 15,
+    rosterId: 9,
+    manager: 'Jack Ringrose',
+    call: 'Unnecessary roughness',
+    text: 'Jack beat the commissioner by 49.84 with Khalil Shakir’s 25 on the bench. In hindsight, starting him over Jameson Williams would have made it 61.04.',
+    penalty: 'Fifteen yards for showing restraint',
+    publishedAt: weekFifteenReviewPublishedAt,
+  },
   {
     leagueId: '1389706813993160704',
     season: '2026',

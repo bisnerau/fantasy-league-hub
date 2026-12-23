@@ -52,7 +52,10 @@ export function RankingsDeck({
                     </p>
                     <p className="truncate text-xs text-muted-foreground">
                       {team && `${entry.manager} · `}
-                      {entry.record} · {entry.recentPoints} pts
+                      {entry.record} ·{' '}
+                      {entry.recentPoints == null
+                        ? 'Bye'
+                        : `${entry.recentPoints} pts`}
                     </p>
                   </div>
                   <RankMovement

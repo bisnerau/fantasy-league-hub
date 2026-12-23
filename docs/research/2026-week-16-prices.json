@@ -1,0 +1,103 @@
+{
+  "week": 16,
+  "season": 2026,
+  "snapshot": "2026-12-23T15:36:33.230Z",
+  "prices": [
+    {
+      "matchup_id": 1359,
+      "roster_id": 6,
+      "numerator": 11,
+      "denominator": 8,
+      "payout": 2.38,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1359,
+      "roster_id": 10,
+      "numerator": 8,
+      "denominator": 11,
+      "payout": 1.73,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1360,
+      "roster_id": 5,
+      "numerator": 7,
+      "denominator": 4,
+      "payout": 2.75,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1360,
+      "roster_id": 9,
+      "numerator": 4,
+      "denominator": 7,
+      "payout": 1.57,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1361,
+      "roster_id": 1,
+      "numerator": 11,
+      "denominator": 10,
+      "payout": 2.1,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1361,
+      "roster_id": 3,
+      "numerator": 10,
+      "denominator": 11,
+      "payout": 1.91,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1362,
+      "roster_id": 4,
+      "numerator": 8,
+      "denominator": 11,
+      "payout": 1.73,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1362,
+      "roster_id": 12,
+      "numerator": 11,
+      "denominator": 8,
+      "payout": 2.38,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1363,
+      "roster_id": 7,
+      "numerator": 6,
+      "denominator": 5,
+      "payout": 2.2,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1363,
+      "roster_id": 8,
+      "numerator": 5,
+      "denominator": 6,
+      "payout": 1.83,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1364,
+      "roster_id": 2,
+      "numerator": 2,
+      "denominator": 5,
+      "payout": 1.4,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    },
+    {
+      "matchup_id": 1364,
+      "roster_id": 11,
+      "numerator": 5,
+      "denominator": 2,
+      "payout": 3.5,
+      "published_at": "2026-12-23T15:44:53.942477+00:00"
+    }
+  ]
+}

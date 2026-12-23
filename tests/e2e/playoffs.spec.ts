@@ -369,7 +369,7 @@ test('no valid snapshot shows unavailable and no made-up probabilities', async (
   await expect(page.locator('.pc-team')).toHaveCount(0);
 });
 
-test('the final MAC 12 table replaces the forecast graphic with the Week 15 draw', async ({
+test('the final MAC 12 table replaces the forecast graphic with the Week 16 draw', async ({
   page,
 }) => {
   const finalInput = {
@@ -395,11 +395,16 @@ test('the final MAC 12 table replaces the forecast graphic with the Week 15 draw
     }),
   );
   await page.goto('/playoff-chances');
-  const games = page.getByRole('region', { name: 'Week 15 fixtures' });
-  await expect(games.getByRole('link')).toHaveCount(4);
-  for (const id of [1, 2, 4, 5]) {
+  const games = page.getByRole('region', { name: 'Week 16 fixtures' });
+  await expect(games.getByRole('link')).toHaveCount(6);
+  await expect(games).toContainText('Shane Marmion v #4 Alan Horgan');
+  await expect(games).toContainText('Karl Moroney v #3 Jack Ringrose');
+  await expect(
+    games.getByText('Loser goes to the Toilet Bowl final'),
+  ).toHaveCount(2);
+  for (const id of [1, 2, 3, 4, 5, 6]) {
     await expect(
-      games.locator(`a[href="/matchups?week=15#matchup-${id}"]`),
+      games.locator(`a[href="/matchups?week=16#matchup-${id}"]`),
     ).toBeVisible();
   }
   await expect(page.locator('.pc-playoff-picture')).toHaveCount(0);

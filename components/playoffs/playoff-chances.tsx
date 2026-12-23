@@ -247,7 +247,7 @@ export function PlayoffChances({
       <div className="pc-intro">
         <header className="pc-hero">
           <p className="ui-kicker">
-            MAC 12 · {draw ? 'WEEK 15' : 'THE RUN-IN'}
+            MAC 12 · {draw ? 'WEEK 16' : 'THE RUN-IN'}
           </p>
           <h1>
             {draw ? 'The playoff draw' : 'Playoff Chances'}
@@ -255,7 +255,7 @@ export function PlayoffChances({
           </h1>
           <p>
             {draw
-              ? 'Shane and Karl have first-round byes.'
+              ? 'Shane faces Alan. Karl plays Jack. Two places in the final.'
               : 'Six spots. One wooden spoon.'}
           </p>
           <p className="pc-season-note">
@@ -308,7 +308,7 @@ export function PlayoffChances({
       )}
       {draw ? (
         <section
-          aria-label="Week 15 fixtures"
+          aria-label="Week 16 fixtures"
           className="grid gap-4 md:grid-cols-2"
         >
           {[
@@ -317,29 +317,31 @@ export function PlayoffChances({
               games: [
                 [
                   1,
-                  '#4 Alan Horgan v #5 Andrew Keenan',
-                  'Winner faces #1 Shane Marmion',
+                  '#1 Shane Marmion v #4 Alan Horgan',
+                  'Semi-final · Alan beat Keenan by 24.70',
                 ],
                 [
                   2,
-                  '#3 Jack Ringrose v #6 Emmet Burns',
-                  'Winner faces #2 Karl Moroney',
+                  '#2 Karl Moroney v #3 Jack Ringrose',
+                  'Semi-final · Jack beat Burns by 49.84',
                 ],
+                [3, '#5 Andrew Keenan v #6 Emmet Burns', 'Fifth-place game'],
               ],
             },
             {
-              title: 'Consolation',
+              title: 'Toilet Bowl',
               games: [
                 [
                   4,
-                  '#8 Aidan Murphy v #9 Niall Murray',
-                  'First-round bye for Tommy O’Brien',
+                  '#12 Tommy O’Brien v #8 Aidan Murphy',
+                  'Loser goes to the Toilet Bowl final',
                 ],
                 [
                   5,
-                  '#7 Joe Ennis v #10 David Sharpe',
-                  'First-round bye for Hugo Walsh',
+                  '#11 Hugo Walsh v #7 Joe Ennis',
+                  'Loser goes to the Toilet Bowl final',
                 ],
+                [6, '#9 Niall Murray v #10 David Sharpe', 'Seventh-place game'],
               ],
             },
           ].map(({ title, games }) => (
@@ -351,7 +353,7 @@ export function PlayoffChances({
               {games.map(([id, names, note]) => (
                 <a
                   key={id}
-                  href={`/matchups?week=15#matchup-${id}`}
+                  href={`/matchups?week=16#matchup-${id}`}
                   className="mt-3 block border-t border-border pt-3 hover:underline"
                 >
                   <strong>{names} ↗</strong>

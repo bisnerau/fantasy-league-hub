@@ -11,6 +11,7 @@ import { weekTwelvePublishedAt } from './newsletters/2026-week-12';
 import { weekThirteenPublishedAt } from './newsletters/2026-week-13';
 import { weekFourteenPublishedAt } from './newsletters/2026-week-14';
 import { weekFifteenPublishedAt } from './newsletters/2026-week-15';
+import { weekSixteenPublishedAt } from './newsletters/2026-week-16';
 
 export type MatchOfTheWeek = NewsletterKey & {
   selectedAt: string;
@@ -203,6 +204,19 @@ export const matchOfTheWeekSelections: readonly MatchOfTheWeek[] = [
       'Friday selection after San Francisco–Los Angeles. Alan beat Keenan by 4.46 in Week 7. Both finished 9–5 and neither has points banked. The defending champion’s first hurdle is the 2021 winner.',
     buildUp:
       'Keenan has averaged 125.96 over three weeks to Alan’s 105.19, but Jacobs missed practice on Thursday and two of Andrew’s bench options play on Saturday. Alan has Burrow, Gibbs and Bowers selected after limited work. We take Horgan at 8/15 against Keenan at 15/8. Shane gets the winner and a week to remind both of them what he scored last Sunday.',
+  },
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 16,
+    sleeperMatchupId: 1,
+    homeRosterId: 6,
+    awayRosterId: 10,
+    selectedAt: weekSixteenPublishedAt,
+    reason:
+      'Alan is one win from his third final in a row. The problem is Shane. He’s beaten the champion twice this season, and only 2.60 separates their Wednesday lineups.',
+    buildUp:
+      'Horgan got 142.48 against Keenan. Even that would have lost both meetings with Marmion. We’re taking Shane at 8/11, though Alan at 11/8 has a lovely last word if it comes down to Detroit. Every time Gibbs gets tackled short of the line, Jake Bates could be kicking three points for Shane.',
   },
 ];
 

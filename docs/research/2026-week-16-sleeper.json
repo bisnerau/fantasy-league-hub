@@ -1,0 +1,2520 @@
+{
+  "asOf": "2026-12-23T15:37:46.833Z",
+  "leagueId": "1389706813993160704",
+  "weeks": [
+    {
+      "id": 245,
+      "week": 15,
+      "locks_at": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "id": 260,
+      "week": 16,
+      "locks_at": "2026-12-27T18:00:00+00:00"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": 1279,
+      "prediction_week_id": 245,
+      "sleeper_matchup_id": 1,
+      "home_roster_id": 3,
+      "away_roster_id": 6,
+      "home_final": 117.78,
+      "away_final": 142.48,
+      "status": "final"
+    },
+    {
+      "id": 1280,
+      "prediction_week_id": 245,
+      "sleeper_matchup_id": 2,
+      "home_roster_id": 1,
+      "away_roster_id": 9,
+      "home_final": 109.7,
+      "away_final": 159.54,
+      "status": "final"
+    },
+    {
+      "id": 1282,
+      "prediction_week_id": 245,
+      "sleeper_matchup_id": 4,
+      "home_roster_id": 2,
+      "away_roster_id": 12,
+      "home_final": 107,
+      "away_final": 79.58,
+      "status": "final"
+    },
+    {
+      "id": 1283,
+      "prediction_week_id": 245,
+      "sleeper_matchup_id": 5,
+      "home_roster_id": 7,
+      "away_roster_id": 11,
+      "home_final": 101.98,
+      "away_final": 125.9,
+      "status": "final"
+    },
+    {
+      "id": 1359,
+      "prediction_week_id": 260,
+      "sleeper_matchup_id": 1,
+      "home_roster_id": 6,
+      "away_roster_id": 10,
+      "home_final": null,
+      "away_final": null,
+      "status": "scheduled"
+    },
+    {
+      "id": 1360,
+      "prediction_week_id": 260,
+      "sleeper_matchup_id": 2,
+      "home_roster_id": 5,
+      "away_roster_id": 9,
+      "home_final": null,
+      "away_final": null,
+      "status": "scheduled"
+    },
+    {
+      "id": 1361,
+      "prediction_week_id": 260,
+      "sleeper_matchup_id": 3,
+      "home_roster_id": 1,
+      "away_roster_id": 3,
+      "home_final": null,
+      "away_final": null,
+      "status": "scheduled"
+    },
+    {
+      "id": 1362,
+      "prediction_week_id": 260,
+      "sleeper_matchup_id": 4,
+      "home_roster_id": 4,
+      "away_roster_id": 12,
+      "home_final": null,
+      "away_final": null,
+      "status": "scheduled"
+    },
+    {
+      "id": 1363,
+      "prediction_week_id": 260,
+      "sleeper_matchup_id": 5,
+      "home_roster_id": 7,
+      "away_roster_id": 8,
+      "home_final": null,
+      "away_final": null,
+      "status": "scheduled"
+    },
+    {
+      "id": 1364,
+      "prediction_week_id": 260,
+      "sleeper_matchup_id": 6,
+      "home_roster_id": 2,
+      "away_roster_id": 11,
+      "home_final": null,
+      "away_final": null,
+      "status": "scheduled"
+    }
+  ],
+  "winners": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": 3,
+      "w": 6,
+      "t1": 6,
+      "t2": 3
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": 1,
+      "w": 9,
+      "t1": 1,
+      "t2": 9
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 10,
+      "t2": 6,
+      "t2_from": {
+        "w": 1
+      }
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 5,
+      "t2": 9,
+      "t2_from": {
+        "w": 2
+      }
+    },
+    {
+      "m": 5,
+      "p": 5,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 3,
+      "t2": 1,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      }
+    },
+    {
+      "m": 6,
+      "p": 1,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      }
+    },
+    {
+      "m": 7,
+      "p": 3,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      }
+    }
+  ],
+  "losers": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": 2,
+      "w": 12,
+      "t1": 2,
+      "t2": 12
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": 11,
+      "w": 7,
+      "t1": 7,
+      "t2": 11
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 4,
+      "t2": 12,
+      "t2_from": {
+        "w": 1
+      }
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 8,
+      "t2": 7,
+      "t2_from": {
+        "w": 2
+      }
+    },
+    {
+      "p": 5,
+      "m": 5,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 2,
+      "t2": 11,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      }
+    },
+    {
+      "p": 1,
+      "m": 6,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      }
+    },
+    {
+      "p": 3,
+      "m": 7,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      }
+    }
+  ],
+  "schedule": [
+    [
+      "HOU @ PHI",
+      "2026-12-25T01:15Z"
+    ],
+    [
+      "GB @ CHI",
+      "2026-12-25T18:00Z"
+    ],
+    [
+      "BUF @ DEN",
+      "2026-12-25T21:30Z"
+    ],
+    [
+      "LAR @ SEA",
+      "2026-12-26T01:15Z"
+    ],
+    [
+      "CIN @ IND",
+      "2026-12-26T21:30Z"
+    ],
+    [
+      "WSH @ MIN",
+      "2026-12-27T01:00Z"
+    ],
+    [
+      "TB @ ATL",
+      "2026-12-27T18:00Z"
+    ],
+    [
+      "LAC @ MIA",
+      "2026-12-27T18:00Z"
+    ],
+    [
+      "ARI @ NO",
+      "2026-12-27T18:00Z"
+    ],
+    [
+      "NE @ NYJ",
+      "2026-12-27T18:00Z"
+    ],
+    [
+      "CAR @ PIT",
+      "2026-12-27T18:00Z"
+    ],
+    [
+      "CLE @ BAL",
+      "2026-12-27T18:00Z"
+    ],
+    [
+      "TEN @ LV",
+      "2026-12-27T21:05Z"
+    ],
+    [
+      "SF @ KC",
+      "2026-12-27T21:25Z"
+    ],
+    [
+      "JAX @ DAL",
+      "2026-12-28T01:20Z"
+    ],
+    [
+      "NYG @ DET",
+      "2026-12-29T01:15Z"
+    ]
+  ],
+  "moves": [
+    [
+      "2026-12-23T08:15:50.971Z",
+      [
+        6
+      ],
+      15,
+      [
+        "CAR"
+      ],
+      [
+        "GB"
+      ]
+    ],
+    [
+      "2026-12-23T08:15:50.971Z",
+      [
+        10
+      ],
+      5,
+      [
+        "Emanuel Wilson"
+      ],
+      [
+        "Dallas Goedert"
+      ]
+    ],
+    [
+      "2026-12-18T18:24:59.016Z",
+      [
+        11
+      ],
+      0,
+      [
+        "NYG"
+      ],
+      [
+        "PHI"
+      ]
+    ],
+    [
+      "2026-12-23T13:34:07.901Z",
+      [
+        8
+      ],
+      0,
+      [
+        "BUF"
+      ],
+      [
+        "DEN"
+      ]
+    ],
+    [
+      "2026-12-23T11:58:16.773Z",
+      [
+        2
+      ],
+      0,
+      [
+        "Spencer Rattler"
+      ],
+      [
+        "Brian Thomas Jr."
+      ]
+    ],
+    [
+      "2026-12-23T11:58:01.390Z",
+      [
+        2
+      ],
+      0,
+      [
+        "J.J. McCarthy"
+      ],
+      [
+        "Matthew Stafford"
+      ]
+    ],
+    [
+      "2026-12-23T11:57:40.981Z",
+      [
+        11
+      ],
+      0,
+      [
+        "Elic Ayomanor"
+      ],
+      [
+        "Chris Godwin Jr."
+      ]
+    ],
+    [
+      "2026-12-23T11:56:50.667Z",
+      [
+        11
+      ],
+      0,
+      [
+        "Charlie Smyth"
+      ],
+      [
+        "Justin Tucker"
+      ]
+    ],
+    [
+      "2026-12-23T11:56:00.964Z",
+      [
+        11
+      ],
+      0,
+      [
+        "LAC"
+      ],
+      [
+        "NYG"
+      ]
+    ],
+    [
+      "2026-12-23T09:02:07.774Z",
+      [
+        9
+      ],
+      0,
+      [
+        "NO"
+      ],
+      [
+        "WAS"
+      ]
+    ]
+  ],
+  "teams": [
+    {
+      "id": 1,
+      "opp": 3,
+      "past": [
+        [
+          3,
+          118.4,
+          118.76
+        ],
+        [
+          14,
+          147,
+          106.24
+        ]
+      ],
+      "form": [
+        141.22,
+        90.08,
+        147,
+        109.7
+      ],
+      "week15": {
+        "starters": [
+          [
+            "Anthony Richardson Sr.",
+            16.4
+          ],
+          [
+            "D'Andre Swift",
+            16.5
+          ],
+          [
+            "RJ Harvey",
+            11.7
+          ],
+          [
+            "Ja'Marr Chase",
+            27.1
+          ],
+          [
+            "Carnell Tate",
+            5.1
+          ],
+          [
+            "Travis Kelce",
+            11.2
+          ],
+          [
+            "Nico Collins",
+            8.7
+          ],
+          [
+            "Tyler Bass",
+            8
+          ],
+          [
+            "TB",
+            5
+          ]
+        ],
+        "bench": [
+          [
+            "Adonai Mitchell",
+            6.9
+          ],
+          [
+            "Tyrone Tracy Jr.",
+            13.1
+          ],
+          [
+            "Jaxson Dart",
+            0
+          ],
+          [
+            "Josh Williams",
+            8.2
+          ],
+          [
+            "De'Zhaun Stribling",
+            0
+          ],
+          [
+            "Harrison Wallace III",
+            19.4
+          ],
+          [
+            "Justice Hill",
+            13
+          ],
+          [
+            "Kyren Williams",
+            13.9
+          ]
+        ]
+      },
+      "projected": 116.06,
+      "starters": [
+        [
+          "Anthony Richardson Sr.",
+          17.52,
+          "IND",
+          null
+        ],
+        [
+          "D'Andre Swift",
+          13.3,
+          "CHI",
+          null
+        ],
+        [
+          "RJ Harvey",
+          9.32,
+          "DEN",
+          null
+        ],
+        [
+          "Ja'Marr Chase",
+          19.22,
+          "CIN",
+          null
+        ],
+        [
+          "Carnell Tate",
+          14.63,
+          "TEN",
+          "Questionable"
+        ],
+        [
+          "Travis Kelce",
+          12.14,
+          "KC",
+          null
+        ],
+        [
+          "Nico Collins",
+          13.47,
+          "HOU",
+          null
+        ],
+        [
+          "Tyler Bass",
+          8.61,
+          "BUF",
+          null
+        ],
+        [
+          "TB",
+          7.85,
+          "TB",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Adonai Mitchell",
+          8.41,
+          "NYJ",
+          null
+        ],
+        [
+          "Tyrone Tracy Jr.",
+          8.8,
+          "NYG",
+          null
+        ],
+        [
+          "Jaxson Dart",
+          null,
+          "NYG",
+          "IR"
+        ],
+        [
+          "Josh Williams",
+          2.81,
+          "TB",
+          null
+        ],
+        [
+          "De'Zhaun Stribling",
+          null,
+          "SF",
+          "IR"
+        ],
+        [
+          "Harrison Wallace III",
+          11.69,
+          "ARI",
+          null
+        ],
+        [
+          "Justice Hill",
+          10.07,
+          "BAL",
+          null
+        ],
+        [
+          "Kyren Williams",
+          8.95,
+          "LAR",
+          null
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "opp": 11,
+      "past": [
+        [
+          7,
+          87.98,
+          101.14
+        ]
+      ],
+      "form": [
+        62.62,
+        79.86,
+        98,
+        107
+      ],
+      "week15": {
+        "starters": [
+          [
+            "Matthew Stafford",
+            15
+          ],
+          [
+            "Kenneth Walker III",
+            24.8
+          ],
+          [
+            "Breece Hall",
+            5.9
+          ],
+          [
+            "Chris Olave",
+            19.4
+          ],
+          [
+            "Mike Evans",
+            15.6
+          ],
+          [
+            "Isaiah Likely",
+            4
+          ],
+          [
+            "Parker Washington",
+            8.3
+          ],
+          [
+            "Spencer Shrader",
+            2
+          ],
+          [
+            "JAX",
+            12
+          ]
+        ],
+        "bench": [
+          [
+            "Brian Thomas Jr.",
+            0
+          ],
+          [
+            "Caleb Douglas",
+            3.6
+          ],
+          [
+            "Kaelon Black",
+            9.1
+          ],
+          [
+            "Rico Dowdle",
+            6.8
+          ],
+          [
+            "Trevor Lawrence",
+            0
+          ],
+          [
+            "Josh Downs",
+            1.6
+          ]
+        ]
+      },
+      "projected": 127.02,
+      "starters": [
+        [
+          "Trevor Lawrence",
+          21,
+          "JAX",
+          "Questionable"
+        ],
+        [
+          "Kenneth Walker III",
+          18.98,
+          "KC",
+          null
+        ],
+        [
+          "Breece Hall",
+          11.25,
+          "NYJ",
+          null
+        ],
+        [
+          "Chris Olave",
+          14.8,
+          "NO",
+          null
+        ],
+        [
+          "Mike Evans",
+          14.15,
+          "SF",
+          "Questionable"
+        ],
+        [
+          "Isaiah Likely",
+          14.47,
+          "NYG",
+          null
+        ],
+        [
+          "Parker Washington",
+          16.24,
+          "JAX",
+          null
+        ],
+        [
+          "Spencer Shrader",
+          9.73,
+          "IND",
+          null
+        ],
+        [
+          "JAX",
+          6.4,
+          "JAX",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Spencer Rattler",
+          17.8,
+          "NO",
+          null
+        ],
+        [
+          "J.J. McCarthy",
+          16.99,
+          "NYG",
+          null
+        ],
+        [
+          "Caleb Douglas",
+          11.93,
+          "MIA",
+          null
+        ],
+        [
+          "Kaelon Black",
+          4.1,
+          "SF",
+          null
+        ],
+        [
+          "Rico Dowdle",
+          10.9,
+          "PIT",
+          null
+        ],
+        [
+          "Josh Downs",
+          9.84,
+          "KC",
+          null
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "opp": 1,
+      "past": [
+        [
+          3,
+          118.76,
+          118.4
+        ],
+        [
+          14,
+          106.24,
+          147
+        ]
+      ],
+      "form": [
+        141.42,
+        130.22,
+        106.24,
+        117.78
+      ],
+      "week15": {
+        "starters": [
+          [
+            "Jared Goff",
+            6.58
+          ],
+          [
+            "Josh Jacobs",
+            17.5
+          ],
+          [
+            "Ashton Jeanty",
+            22.5
+          ],
+          [
+            "Christian Watson",
+            17.6
+          ],
+          [
+            "Rome Odunze",
+            15.2
+          ],
+          [
+            "Tommy Tremble",
+            17
+          ],
+          [
+            "Zay Flowers",
+            10.4
+          ],
+          [
+            "Brandon Aubrey",
+            5
+          ],
+          [
+            "KC",
+            6
+          ]
+        ],
+        "bench": [
+          [
+            "Terrance Ferguson",
+            0
+          ],
+          [
+            "Emmett Johnson",
+            1.9
+          ],
+          [
+            "Saquon Barkley",
+            7.6
+          ],
+          [
+            "DeVonta Smith",
+            19.9
+          ],
+          [
+            "Tyler Allgeier",
+            6.4
+          ],
+          [
+            "Alec Pierce",
+            0
+          ],
+          [
+            "Chig Okonkwo",
+            1.9
+          ],
+          [
+            "PIT",
+            9
+          ]
+        ]
+      },
+      "projected": 121.61,
+      "starters": [
+        [
+          "Jared Goff",
+          18.15,
+          "DET",
+          null
+        ],
+        [
+          "Josh Jacobs",
+          15.51,
+          "GB",
+          "Questionable"
+        ],
+        [
+          "Ashton Jeanty",
+          16.44,
+          "LV",
+          null
+        ],
+        [
+          "Christian Watson",
+          16.39,
+          "GB",
+          "Questionable"
+        ],
+        [
+          "Rome Odunze",
+          13.83,
+          "CHI",
+          null
+        ],
+        [
+          "Tommy Tremble",
+          9.09,
+          "CAR",
+          null
+        ],
+        [
+          "Zay Flowers",
+          15.78,
+          "BAL",
+          null
+        ],
+        [
+          "Brandon Aubrey",
+          9.84,
+          "DAL",
+          null
+        ],
+        [
+          "PIT",
+          6.58,
+          "PIT",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Terrance Ferguson",
+          null,
+          "LAR",
+          "IR"
+        ],
+        [
+          "Emmett Johnson",
+          6.1,
+          "KC",
+          null
+        ],
+        [
+          "Saquon Barkley",
+          8.44,
+          "PHI",
+          "Questionable"
+        ],
+        [
+          "DeVonta Smith",
+          14.22,
+          "PHI",
+          null
+        ],
+        [
+          "Tyler Allgeier",
+          10.11,
+          "ARI",
+          null
+        ],
+        [
+          "Alec Pierce",
+          null,
+          "IND",
+          "IR"
+        ],
+        [
+          "Chig Okonkwo",
+          7.06,
+          "WAS",
+          null
+        ],
+        [
+          "KC",
+          5.89,
+          "KC",
+          null
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "opp": 12,
+      "past": [
+        [
+          5,
+          157.12,
+          120.44
+        ]
+      ],
+      "form": [
+        126.3,
+        77.3,
+        96.54,
+        null
+      ],
+      "week15": null,
+      "projected": 102.15,
+      "starters": [
+        [
+          "Justin Herbert",
+          18.4,
+          "LAC",
+          null
+        ],
+        [
+          "Bhayshul Tuten",
+          16.28,
+          "JAX",
+          null
+        ],
+        [
+          "Rhamondre Stevenson",
+          15.1,
+          "NE",
+          null
+        ],
+        [
+          "Jordyn Tyson",
+          8.64,
+          "NO",
+          null
+        ],
+        [
+          "DJ Moore",
+          13.99,
+          "BUF",
+          null
+        ],
+        [
+          "Cade Otton",
+          6.93,
+          "TB",
+          null
+        ],
+        [
+          "Kyle Monangai",
+          8.21,
+          "CHI",
+          null
+        ],
+        [
+          "Joey Slye",
+          7.99,
+          "TEN",
+          null
+        ],
+        [
+          "CHI",
+          6.61,
+          "CHI",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Bucky Irving",
+          16.67,
+          "TB",
+          "Questionable"
+        ],
+        [
+          "Colston Loveland",
+          10.13,
+          "CHI",
+          "Questionable"
+        ],
+        [
+          "Fernando Mendoza",
+          19.25,
+          "LV",
+          null
+        ],
+        [
+          "Denzel Boston",
+          11.06,
+          "CLE",
+          null
+        ],
+        [
+          "A.J. Brown",
+          null,
+          "NE",
+          "IR"
+        ],
+        [
+          "Cameron Dicker",
+          7.95,
+          "LAC",
+          null
+        ],
+        [
+          "Tank Dell",
+          5.76,
+          "HOU",
+          "Questionable"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "opp": 9,
+      "past": [
+        [
+          7,
+          88.72,
+          124.72
+        ]
+      ],
+      "form": [
+        126.9,
+        82,
+        92.46,
+        null
+      ],
+      "week15": null,
+      "projected": 124.49,
+      "starters": [
+        [
+          "Jayden Daniels",
+          16.21,
+          "WAS",
+          null
+        ],
+        [
+          "Bijan Robinson",
+          16.09,
+          "ATL",
+          "Questionable"
+        ],
+        [
+          "Jonah Coleman",
+          14.05,
+          "DEN",
+          null
+        ],
+        [
+          "Garrett Wilson",
+          14.06,
+          "NYJ",
+          null
+        ],
+        [
+          "George Pickens",
+          14.73,
+          "DAL",
+          null
+        ],
+        [
+          "Trey McBride",
+          16.42,
+          "ARI",
+          null
+        ],
+        [
+          "Blake Corum",
+          13.85,
+          "LAR",
+          null
+        ],
+        [
+          "Evan McPherson",
+          10.58,
+          "CIN",
+          null
+        ],
+        [
+          "HOU",
+          8.5,
+          "HOU",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Shedeur Sanders",
+          16.14,
+          "CLE",
+          null
+        ],
+        [
+          "Keenan Allen",
+          9.46,
+          "SF",
+          null
+        ],
+        [
+          "Aaron Jones Sr.",
+          10.94,
+          "MIN",
+          "Questionable"
+        ],
+        [
+          "Brian Robinson Jr.",
+          5.51,
+          "ATL",
+          null
+        ],
+        [
+          "Bryce Young",
+          17.03,
+          "CAR",
+          null
+        ],
+        [
+          "Sean Tucker",
+          7.76,
+          "TB",
+          null
+        ],
+        [
+          "CLE",
+          6.23,
+          "CLE",
+          null
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "opp": 10,
+      "past": [
+        [
+          1,
+          136.16,
+          147.66
+        ],
+        [
+          12,
+          123.34,
+          183.04
+        ]
+      ],
+      "form": [
+        123.34,
+        105.24,
+        86.98,
+        142.48
+      ],
+      "week15": {
+        "starters": [
+          [
+            "Joe Burrow",
+            16.18
+          ],
+          [
+            "Jahmyr Gibbs",
+            30.2
+          ],
+          [
+            "Chase Brown",
+            11.1
+          ],
+          [
+            "Luther Burden III",
+            21.2
+          ],
+          [
+            "Jaylen Waddle",
+            10.4
+          ],
+          [
+            "Brock Bowers",
+            20
+          ],
+          [
+            "Stefon Diggs",
+            12.4
+          ],
+          [
+            "Jason Myers",
+            13
+          ],
+          [
+            "GB",
+            8
+          ]
+        ],
+        "bench": [
+          [
+            "Chris Rodriguez Jr.",
+            1.5
+          ],
+          [
+            "Bo Nix",
+            21.04
+          ],
+          [
+            "Marvin Harrison Jr.",
+            15.8
+          ],
+          [
+            "Darren Waller",
+            0
+          ],
+          [
+            "Samaje Perine",
+            3.6
+          ],
+          [
+            "Jordan Addison",
+            23.6
+          ]
+        ]
+      },
+      "projected": 132.75,
+      "starters": [
+        [
+          "Joe Burrow",
+          23.53,
+          "CIN",
+          "Questionable"
+        ],
+        [
+          "Jahmyr Gibbs",
+          27.16,
+          "DET",
+          null
+        ],
+        [
+          "Chase Brown",
+          13.99,
+          "CIN",
+          "Questionable"
+        ],
+        [
+          "Luther Burden III",
+          13.92,
+          "CHI",
+          null
+        ],
+        [
+          "Jaylen Waddle",
+          9.89,
+          "DEN",
+          null
+        ],
+        [
+          "Brock Bowers",
+          18.35,
+          "LV",
+          null
+        ],
+        [
+          "Jordan Addison",
+          9.85,
+          "MIN",
+          null
+        ],
+        [
+          "Jason Myers",
+          8.37,
+          "SEA",
+          null
+        ],
+        [
+          "CAR",
+          7.69,
+          "CAR",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Chris Rodriguez Jr.",
+          2.62,
+          "JAX",
+          null
+        ],
+        [
+          "Bo Nix",
+          16.13,
+          "DEN",
+          null
+        ],
+        [
+          "Marvin Harrison Jr.",
+          6.32,
+          "HOU",
+          null
+        ],
+        [
+          "Stefon Diggs",
+          11.42,
+          "WAS",
+          "Questionable"
+        ],
+        [
+          "Darren Waller",
+          5.9,
+          "CAR",
+          "Questionable"
+        ],
+        [
+          "Samaje Perine",
+          10.55,
+          "CIN",
+          "Questionable"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "opp": 8,
+      "past": [
+        [
+          8,
+          122.6,
+          117.58
+        ]
+      ],
+      "form": [
+        109.72,
+        118.12,
+        155.08,
+        101.98
+      ],
+      "week15": {
+        "starters": [
+          [
+            "Brock Purdy",
+            22.58
+          ],
+          [
+            "Zach Charbonnet",
+            7.7
+          ],
+          [
+            "Cam Skattebo",
+            19.2
+          ],
+          [
+            "Amon-Ra St. Brown",
+            6.4
+          ],
+          [
+            "Malik Nabers",
+            21.4
+          ],
+          [
+            "Sam LaPorta",
+            6.3
+          ],
+          [
+            "Matthew Golden",
+            8.4
+          ],
+          [
+            "Drew Stevens",
+            3
+          ],
+          [
+            "SEA",
+            7
+          ]
+        ],
+        "bench": [
+          [
+            "Raheim Sanders",
+            12.2
+          ],
+          [
+            "Ollie Gordon II",
+            0
+          ],
+          [
+            "Emeka Egbuka",
+            4.1
+          ],
+          [
+            "TreVeyon Henderson",
+            0
+          ],
+          [
+            "Dalton Schultz",
+            8.6
+          ],
+          [
+            "Jalen Hurts",
+            0
+          ],
+          [
+            "Pat Freiermuth",
+            9.4
+          ],
+          [
+            "Brenton Strange",
+            4
+          ]
+        ]
+      },
+      "projected": 114.18,
+      "starters": [
+        [
+          "Brock Purdy",
+          19.75,
+          "SF",
+          null
+        ],
+        [
+          "Zach Charbonnet",
+          11.92,
+          "SEA",
+          "Questionable"
+        ],
+        [
+          "Cam Skattebo",
+          10.97,
+          "NYG",
+          null
+        ],
+        [
+          "Amon-Ra St. Brown",
+          18.5,
+          "DET",
+          "Questionable"
+        ],
+        [
+          "Malik Nabers",
+          16.46,
+          "NYG",
+          null
+        ],
+        [
+          "Sam LaPorta",
+          10.77,
+          "DET",
+          null
+        ],
+        [
+          "Matthew Golden",
+          17.67,
+          "GB",
+          null
+        ],
+        [
+          "Drew Stevens",
+          null,
+          "WAS",
+          "IR"
+        ],
+        [
+          "SEA",
+          8.14,
+          "SEA",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Raheim Sanders",
+          6.24,
+          "CLE",
+          null
+        ],
+        [
+          "Ollie Gordon II",
+          8.84,
+          "MIA",
+          "Questionable"
+        ],
+        [
+          "Emeka Egbuka",
+          9.57,
+          "TB",
+          null
+        ],
+        [
+          "TreVeyon Henderson",
+          3.37,
+          "NE",
+          "IR"
+        ],
+        [
+          "Dalton Schultz",
+          7.01,
+          "HOU",
+          null
+        ],
+        [
+          "Jalen Hurts",
+          null,
+          "PHI",
+          "IR"
+        ],
+        [
+          "Pat Freiermuth",
+          8.01,
+          "PIT",
+          null
+        ],
+        [
+          "Brenton Strange",
+          10.55,
+          "JAX",
+          null
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "opp": 7,
+      "past": [
+        [
+          8,
+          117.58,
+          122.6
+        ]
+      ],
+      "form": [
+        139.9,
+        77.16,
+        107.98,
+        null
+      ],
+      "week15": null,
+      "projected": 118.89,
+      "starters": [
+        [
+          "Caleb Williams",
+          18.63,
+          "CHI",
+          null
+        ],
+        [
+          "Javonte Williams",
+          15.02,
+          "DAL",
+          null
+        ],
+        [
+          "Jonathan Taylor",
+          16.34,
+          "IND",
+          null
+        ],
+        [
+          "Tee Higgins",
+          16.82,
+          "CIN",
+          null
+        ],
+        [
+          "KC Concepcion Jr.",
+          12.32,
+          "CLE",
+          null
+        ],
+        [
+          "Juwan Johnson",
+          8.06,
+          "NO",
+          null
+        ],
+        [
+          "Ladd McConkey",
+          14.48,
+          "LAC",
+          null
+        ],
+        [
+          "Cam Little",
+          10.65,
+          "JAX",
+          null
+        ],
+        [
+          "BUF",
+          6.57,
+          "BUF",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Braelon Allen",
+          11.04,
+          "NYJ",
+          null
+        ],
+        [
+          "Jonathon Brooks",
+          4.45,
+          "CAR",
+          null
+        ],
+        [
+          "Sione Vaki",
+          2.23,
+          "DET",
+          null
+        ],
+        [
+          "Makai Lemon",
+          7.06,
+          "PHI",
+          null
+        ],
+        [
+          "Josh Cameron",
+          6.21,
+          "JAX",
+          null
+        ],
+        [
+          "Patrick Mahomes",
+          17.54,
+          "KC",
+          null
+        ],
+        [
+          "David Montgomery",
+          null,
+          "HOU",
+          "IR"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "opp": 5,
+      "past": [
+        [
+          7,
+          124.72,
+          88.72
+        ]
+      ],
+      "form": [
+        110.74,
+        159.58,
+        163.44,
+        159.54
+      ],
+      "week15": {
+        "starters": [
+          [
+            "Josh Allen",
+            32.54
+          ],
+          [
+            "Christian McCaffrey",
+            28.2
+          ],
+          [
+            "Tony Pollard",
+            17.8
+          ],
+          [
+            "Justin Jefferson",
+            19.4
+          ],
+          [
+            "Jameson Williams",
+            13.8
+          ],
+          [
+            "Harold Fannin Jr.",
+            18.4
+          ],
+          [
+            "Derrick Henry",
+            13.4
+          ],
+          [
+            "Trey Smack",
+            4
+          ],
+          [
+            "WAS",
+            12
+          ]
+        ],
+        "bench": [
+          [
+            "Jayden Reed",
+            0
+          ],
+          [
+            "Dalton Kincaid",
+            1.6
+          ],
+          [
+            "Courtland Sutton",
+            3.6
+          ],
+          [
+            "Deebo Samuel Sr.",
+            9.5
+          ],
+          [
+            "Matt Gay",
+            14
+          ],
+          [
+            "Khalil Shakir",
+            25
+          ],
+          [
+            "DET",
+            17
+          ]
+        ]
+      },
+      "projected": 137.69,
+      "starters": [
+        [
+          "Josh Allen",
+          23.42,
+          "BUF",
+          null
+        ],
+        [
+          "Christian McCaffrey",
+          18.89,
+          "SF",
+          null
+        ],
+        [
+          "Tony Pollard",
+          18.3,
+          "TEN",
+          null
+        ],
+        [
+          "Justin Jefferson",
+          17.88,
+          "MIN",
+          null
+        ],
+        [
+          "Jameson Williams",
+          14.32,
+          "DET",
+          null
+        ],
+        [
+          "Harold Fannin Jr.",
+          12.5,
+          "CLE",
+          null
+        ],
+        [
+          "Derrick Henry",
+          13.95,
+          "BAL",
+          null
+        ],
+        [
+          "Matt Gay",
+          10.15,
+          "LV",
+          null
+        ],
+        [
+          "NO",
+          8.28,
+          "NO",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Jayden Reed",
+          null,
+          "GB",
+          "IR"
+        ],
+        [
+          "Dalton Kincaid",
+          8.01,
+          "BUF",
+          null
+        ],
+        [
+          "Trey Smack",
+          7.2,
+          "GB",
+          null
+        ],
+        [
+          "Courtland Sutton",
+          4.06,
+          "DEN",
+          null
+        ],
+        [
+          "Deebo Samuel Sr.",
+          7.68,
+          "SF",
+          "Questionable"
+        ],
+        [
+          "Khalil Shakir",
+          10.95,
+          "BUF",
+          null
+        ],
+        [
+          "DET",
+          6.76,
+          "DET",
+          null
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "opp": 6,
+      "past": [
+        [
+          1,
+          147.66,
+          136.16
+        ],
+        [
+          12,
+          183.04,
+          123.34
+        ]
+      ],
+      "form": [
+        183.04,
+        92.62,
+        169.36,
+        null
+      ],
+      "week15": null,
+      "projected": 135.35,
+      "starters": [
+        [
+          "C.J. Stroud",
+          17.11,
+          "HOU",
+          null
+        ],
+        [
+          "Jaylen Warren",
+          12.93,
+          "PIT",
+          null
+        ],
+        [
+          "Chuba Hubbard",
+          19.02,
+          "CAR",
+          null
+        ],
+        [
+          "Jaxon Smith-Njigba",
+          23.06,
+          "SEA",
+          null
+        ],
+        [
+          "CeeDee Lamb",
+          20.11,
+          "DAL",
+          null
+        ],
+        [
+          "George Kittle",
+          13.32,
+          "SF",
+          null
+        ],
+        [
+          "Pat Bryant",
+          14.18,
+          "DEN",
+          null
+        ],
+        [
+          "Jake Bates",
+          9.53,
+          "DET",
+          null
+        ],
+        [
+          "SF",
+          6.09,
+          "SF",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Emanuel Wilson",
+          7.65,
+          "SEA",
+          null
+        ],
+        [
+          "Jalen Coker",
+          11.62,
+          "CAR",
+          null
+        ],
+        [
+          "Dylan Sampson",
+          7.06,
+          "CLE",
+          null
+        ],
+        [
+          "Jacory Croskey-Merritt",
+          8.63,
+          "WAS",
+          null
+        ],
+        [
+          "Jeremiyah Love",
+          7.44,
+          "ARI",
+          "IR"
+        ],
+        [
+          "Ted Hurst III",
+          7.76,
+          "TB",
+          null
+        ],
+        [
+          "Lamar Jackson",
+          null,
+          "BAL",
+          "IR"
+        ],
+        [
+          "Isiah Pacheco",
+          1.59,
+          "DET",
+          "Questionable"
+        ],
+        [
+          "Puka Nacua",
+          null,
+          "LAR",
+          "IR"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "opp": 2,
+      "past": [
+        [
+          7,
+          101.14,
+          87.98
+        ]
+      ],
+      "form": [
+        95.32,
+        99.46,
+        103.68,
+        125.9
+      ],
+      "week15": {
+        "starters": [
+          [
+            "Jordan Love",
+            27.3
+          ],
+          [
+            "Jordan Mason",
+            3.8
+          ],
+          [
+            "Omarion Hampton",
+            8.6
+          ],
+          [
+            "Tetairoa McMillan",
+            34.1
+          ],
+          [
+            "Rashee Rice",
+            2.7
+          ],
+          [
+            "Tyler Warren",
+            12.5
+          ],
+          [
+            "Konata Mumpfield",
+            16.9
+          ],
+          [
+            "Justin Tucker",
+            8
+          ],
+          [
+            "NYG",
+            12
+          ]
+        ],
+        "bench": [
+          [
+            "Tre Tucker",
+            9.5
+          ],
+          [
+            "Michael Wilson",
+            0
+          ],
+          [
+            "Woody Marks",
+            4.6
+          ],
+          [
+            "Cam Ward",
+            18.76
+          ],
+          [
+            "Hunter Henry",
+            15
+          ],
+          [
+            "Chris Godwin Jr.",
+            0
+          ],
+          [
+            "Kyle Pitts Sr.",
+            17.7
+          ],
+          [
+            "De'Von Achane",
+            0
+          ]
+        ]
+      },
+      "projected": 104.17,
+      "starters": [
+        [
+          "Jordan Love",
+          19.12,
+          "GB",
+          null
+        ],
+        [
+          "Jordan Mason",
+          9.05,
+          "MIN",
+          null
+        ],
+        [
+          "Omarion Hampton",
+          13.22,
+          "LAC",
+          null
+        ],
+        [
+          "Tetairoa McMillan",
+          15.1,
+          "CAR",
+          null
+        ],
+        [
+          "Rashee Rice",
+          10.03,
+          "KC",
+          null
+        ],
+        [
+          "Tyler Warren",
+          11.58,
+          "IND",
+          null
+        ],
+        [
+          "Tre Tucker",
+          9.97,
+          "LV",
+          null
+        ],
+        [
+          "Charlie Smyth",
+          8.75,
+          "NO",
+          null
+        ],
+        [
+          "LAC",
+          7.35,
+          "LAC",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Michael Wilson",
+          null,
+          "ARI",
+          "IR"
+        ],
+        [
+          "Woody Marks",
+          9.28,
+          "HOU",
+          null
+        ],
+        [
+          "Elic Ayomanor",
+          10.48,
+          "TEN",
+          null
+        ],
+        [
+          "Cam Ward",
+          18.66,
+          "TEN",
+          null
+        ],
+        [
+          "Konata Mumpfield",
+          5.6,
+          "LAR",
+          null
+        ],
+        [
+          "Hunter Henry",
+          8.56,
+          "NE",
+          null
+        ],
+        [
+          "Kyle Pitts Sr.",
+          8.77,
+          "ATL",
+          null
+        ],
+        [
+          "De'Von Achane",
+          null,
+          "MIA",
+          "IR"
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "opp": 4,
+      "past": [
+        [
+          5,
+          120.44,
+          157.12
+        ]
+      ],
+      "form": [
+        134.64,
+        112.82,
+        140.04,
+        79.58
+      ],
+      "week15": {
+        "starters": [
+          [
+            "Kirk Cousins",
+            18.78
+          ],
+          [
+            "James Cook III",
+            11.5
+          ],
+          [
+            "Travis Etienne Jr.",
+            14.4
+          ],
+          [
+            "Jakobi Meyers",
+            0
+          ],
+          [
+            "Drake London",
+            0
+          ],
+          [
+            "T.J. Hockenson",
+            15.2
+          ],
+          [
+            "DK Metcalf",
+            12.7
+          ],
+          [
+            "Will Reichard",
+            6
+          ],
+          [
+            "MIN",
+            1
+          ]
+        ],
+        "bench": [
+          [
+            "Xavier Hutchinson",
+            6.4
+          ],
+          [
+            "Quinshon Judkins",
+            0
+          ],
+          [
+            "Omar Cooper Jr.",
+            2.4
+          ],
+          [
+            "Davante Adams",
+            0
+          ],
+          [
+            "Dak Prescott",
+            28.04
+          ],
+          [
+            "Alvin Kamara",
+            1.9
+          ],
+          [
+            "Kenny Gainwell",
+            0
+          ]
+        ]
+      },
+      "projected": 110.66,
+      "starters": [
+        [
+          "Kirk Cousins",
+          18.09,
+          "MIN",
+          null
+        ],
+        [
+          "James Cook III",
+          16.51,
+          "BUF",
+          null
+        ],
+        [
+          "Travis Etienne Jr.",
+          12.71,
+          "NO",
+          null
+        ],
+        [
+          "Jakobi Meyers",
+          9.32,
+          "JAX",
+          null
+        ],
+        [
+          "Drake London",
+          14.57,
+          "ATL",
+          "Questionable"
+        ],
+        [
+          "T.J. Hockenson",
+          11.79,
+          "MIN",
+          "Questionable"
+        ],
+        [
+          "DK Metcalf",
+          8.84,
+          "PIT",
+          null
+        ],
+        [
+          "Will Reichard",
+          10.13,
+          "MIN",
+          null
+        ],
+        [
+          "MIN",
+          8.7,
+          "MIN",
+          null
+        ]
+      ],
+      "bench": [
+        [
+          "Xavier Hutchinson",
+          5.75,
+          "HOU",
+          null
+        ],
+        [
+          "Quinshon Judkins",
+          5.51,
+          "CLE",
+          "Questionable"
+        ],
+        [
+          "Omar Cooper Jr.",
+          9.09,
+          "NYJ",
+          null
+        ],
+        [
+          "Davante Adams",
+          14.23,
+          "LAR",
+          "IR"
+        ],
+        [
+          "Dak Prescott",
+          19.51,
+          "DAL",
+          null
+        ],
+        [
+          "Alvin Kamara",
+          3.41,
+          "NO",
+          null
+        ],
+        [
+          "Kenny Gainwell",
+          null,
+          "TB",
+          "IR"
+        ]
+      ]
+    }
+  ]
+}

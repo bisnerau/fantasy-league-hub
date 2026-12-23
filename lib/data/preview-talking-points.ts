@@ -11,9 +11,33 @@ import { weekTwelvePublishedAt } from './newsletters/2026-week-12';
 import { weekThirteenPublishedAt } from './newsletters/2026-week-13';
 import { weekFourteenPublishedAt } from './newsletters/2026-week-14';
 import { weekFifteenPublishedAt } from './newsletters/2026-week-15';
+import { weekSixteenPublishedAt } from './newsletters/2026-week-16';
 
 // Preview-day homepage copy is separate from the frozen Tuesday ranking archive.
 const editions = [
+  {
+    leagueId: '1389706813993160704',
+    season: '2026',
+    week: 16,
+    publishedAt: weekSixteenPublishedAt,
+    points: [
+      {
+        title: 'Six NFL games start before the picks close',
+        text: 'Houston and Philadelphia kick off at 01:15 Irish time on Christmas morning. All six previews and prices are from Wednesday, before kickoff and final injury news. Picks and Bankers lock on Sunday 27 December at 18:00 Irish time.',
+        href: '/matchups?week=16',
+      },
+      {
+        title: 'Joe is a kicker short',
+        text: 'Drew Stevens is on IR at the Wednesday check. Joe’s 6/5 against Hugo covers eight players. Four of them are due to play in the last game of the week.',
+        href: '/matchups?week=16#matchup-5',
+      },
+      {
+        title: 'Dave and Niall play for seventh',
+        text: 'The losers of Tommy–Murphy and Joe–Hugo meet in the Toilet Bowl final. Tommy’s Away Day was decided by the regular-season table and stands whatever happens.',
+        href: '/playoff-chances',
+      },
+    ],
+  },
   {
     leagueId: '1389706813993160704',
     season: '2026',

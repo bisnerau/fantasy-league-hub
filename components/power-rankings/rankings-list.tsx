@@ -16,7 +16,7 @@ export type RankingRow = {
   manager: string;
   avatar: string | null;
   record: string;
-  points: number;
+  points: number | null;
   verdict: string;
   href: string;
 };
@@ -98,7 +98,9 @@ export function RankingsList({
                     {row.record}
                     <span aria-hidden="true"> · </span>
                     <span className="sr-only">, </span>
-                    {row.points.toFixed(2)} pts
+                    {row.points == null
+                      ? 'Bye'
+                      : `${row.points.toFixed(2)} pts`}
                   </span>
                 </span>
                 <RankMovement rank={row.rank} previousRank={row.previousRank} />
